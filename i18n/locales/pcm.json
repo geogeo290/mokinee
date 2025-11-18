@@ -1,0 +1,1288 @@
+{
+  "language": {
+    "title": "Shus yu langwej",
+    "subtitle": "To kontinu, yu suppose shus di langwej wey yu wan yuz dis app",
+    "french": "French",
+    "english": "English",
+    "fulfulde": "Fulfuldé",
+    "pidgin": "Pidgin"
+  },
+  "onboarding": {
+    "screen1": {
+      "title": "Protet yu animal dem even from far",
+      "subtitle": "Animal siknes fit kam anytaim. Wen yu animal die, e go pain yu famili and yu komuniti bad bad."
+    },
+    "screen2": {
+      "title": "Vet doktor dey always wit yu",
+      "subtitle": "Wit Mokine, yu go get vet doktor helep for yu fon. No nid to wait, helep dey for yu hand."
+    },
+    "screen3": {
+      "title": "Welkom to Mokine",
+      "signup": "Sayn op",
+      "login": "Login"
+    },
+    "skip": "Skip",
+    "next": "Neks"
+  },
+  "auth": {
+    "signup": {
+      "title": "Sayn Op",
+      "subtitle": "Kreat akant and join",
+      "mokine": "Mokine",
+      "step1": "Step 1",
+      "step2": "Step 2",
+      "name": "Enta yu nem",
+      "status": "Shus yu status",
+      "veterinarian": "Vet doktor",
+      "farmer": "Fama",
+      "email": "Enta yu imel",
+      "password": "Enta yu paswod",
+      "confirmPassword": "Konfam yu paswod",
+      "region": "Shus rijion",
+      "city": "Shus siti",
+      "phone": "Enta yu fon nomba",
+      "nextButton": "Neks",
+      "signupButton": "Sayn Op",
+      "signingUp": "Dey sayn op",
+      "alreadyHaveAccount": "Yu don get akant?",
+      "loginLink": "Login"
+    },
+    "login": {
+  "title": "Login",
+  "subtitle": "Wi dey very happy to si yu agen",
+  "email": "Enta yu imel",
+  "password": "Enta yu paswod",
+  "rememberMe": "Rimemba mi",
+  "forgotPassword": "yu fogat paswod?",
+  "loginButton": "Login",
+  "loggingIn": "Dey login...",
+  "noAccount": "Yu neva get akant?",
+  "signupLink": "Kreat akant",
+  "errors": {
+    "emailRequired": "Imel dey important",
+    "emailInvalid": "Dis imel format no koret",
+    "passwordRequired": "Paswod dey important",
+    "invalidCredentials": "Paswod o imel no koret",
+    "networkError": "Intanet palava, tray agen"
+  }
+},
+"forgotPassword": {
+  "title": "Yu Fogat Paswod",
+  "subtitle": "Enta yu imel adres,\nWi go send yu kod to shek.",
+  "emailPlaceholder": "Imel adres",
+  "continueButton": "Kontinu",
+  "errors": {
+    "emailRequired": "Imel adres dey important",
+    "serverError": "Wi no fit konek to sava"
+  }
+},
+"resetPassword": {
+  "title": "Reset Paswod",
+  "subtitle": "Enta yu nyu paswod.",
+  "passwordPlaceholder": "Enta yu paswod",
+  "confirmPasswordPlaceholder": "Konfam yu paswod",
+  "continueButton": "Kontinu",
+  "errors": {
+    "passwordRequired": "Abeg enta paswod.",
+    "passwordsMismatch": "Di tu paswod no di sem.",
+    "serverError": "Sava konekshon palava."
+  }
+},
+"passwordResetSuccess": {
+  "title": "Reset Paswod",
+  "message": "Yu paswod don reset sakasfully",
+  "continueButton": "Kontinu"
+},
+
+  
+    "verifyEmail": {
+      "title": "Verifay Kod",
+      "subtitle": "Dem don send one verifay kod go for dis email adresh: ",
+      "codePlaceholder": "Put di 4-digit kod",
+      "continueButton": "Go Front",
+      "noCode": "Ah no receive di kod. Make dem send am again?",
+      "errors": {
+        "codeRequired": "Plis put di verifay kod.",
+        "invalidCode": "Di kod no korekt, tray again!",
+        "verificationError": "Di verifay get problem",
+        "connectionError": "Problem for server konekshon",
+        "resendError": "Dem no fit send di kod again"
+      },
+      "success": {
+        "resendSuccess": "Dem don send one new kod!"
+      }
+    },
+    "verifyAccount": {
+  "title": "Verifay",
+  "subtitle": "Put di 4-digit kod dem don send go for your email adresh.",
+  "codePlaceholder": "Put di kod",
+  "continueButton": "Go Front",
+  "noCodePrefix": "Yu no receive any kod?",
+  "resendLink": "Send again",
+  "errors": {
+    "codeRequired": "Plis put di kod.",
+    "invalidCode": "Di kod no korekt",
+    "verificationError": "Something do di verifay process",
+    "genericError": "Error"
+  }
+},
+"verifyPasswordCode": {
+  "title": "Shek di Kod",
+  "subtitle": "Enta di konfameshon kod wey dem send go yu imel.",
+  "codePlaceholder": "Konfameshon kod",
+  "continueButton": "Kontinu",
+  "noCode": "Yu neva risiv kod?",
+  "resend": "Send kod agen"
+},
+
+    "errors": {
+      "nameRequired": "Nem dey important",
+      "statusRequired": "Status dey important",
+      "emailRequired": "Imel dey important",
+      "emailInvalid": "Dis imel no koret",
+      "passwordRequired": "Paswod dey important",
+      "passwordTooShort": "Paswod suppose get at least 6 leters",
+      "confirmPasswordRequired": "Konfam yu paswod",
+      "passwordsMismatch": "Di tu paswod no di sem",
+      "regionRequired": "Rijion dey important",
+      "cityRequired": "Siti dey important",
+      "phoneRequired": "Fon nomba dey important",
+      "phoneTooShort": "Fon nomba suppose get at least 9 nomba",
+      "signupError": "Palava hapin wen yu dey sayn op"
+    }
+  },
+  "home": {
+    "greeting": "How far,",
+    "progress": {
+      "label": "Animals"
+    },
+    "dashboard": {
+      "underSurveillance": "Dem dey watch am",
+      "healthyAlert": "Health wahala"
+    },
+    "collars": {
+      "title": "Collar",
+      "noSignal": "No signal",
+      "activity": {
+        "active": "E dey work",
+        "inactive": "E no dey work"
+      }
+    },
+    "regions": {
+      "extremeNord": "Far North",
+      "centre": "Center",
+      "littoral": "Littoral",
+      "ouest": "West"
+    },
+    "seeMore": "See more",
+    "actions": {
+      "mokineIA": "Mokine AI",
+      "sickAnimals": "Sick animals",
+      "map": "Map"
+    },
+    "alert": {
+      "title": "Comot for app",
+      "message": "You sure say you wan comot for dis app?",
+      "cancel": "No",
+      "confirm": "Yes, comot"
+    },
+    "modal": {
+      "title": "No collar dey connect",
+      "message": "Abeg put di collar for di animal body so you go dey receive im data for real time",
+      "button": "OK"
+    },
+    "connectionAlert": {
+      "title": "No collar dey connect"
+    }
+  },
+  "infoAnim": {
+    "headerTitle": "Add animal",
+    "headerTitleEdit": "Change animal info",
+    "especePlaceholder": "Wetin kind animal (like: Cow, Goat...)",
+    "especeError": "Abeg write wetin kind animal",
+    "codePlaceholder": "Special code (if you get)",
+    "sexePlaceholder": "Choose if na male or female",
+    "sexeError": "Abeg choose if na male or female",
+    "sexeMale": "Male",
+    "sexeFemelle": "Female",
+    "etatPlaceholder": "How e sick be",
+    "etatError": "Abeg choose how e sick be",
+    "etatMalade": "E sick",
+    "etatTraitement": "Dem dey treat am",
+    "etatGueri": "E don better",
+    "symptomePlaceholder": "Talk wetin you see for di animal...",
+    "symptomeError": "Abeg talk wetin you see",
+    "alertImageTitle": "Add picture",
+    "alertImageMessage": "Choose wey you wan take",
+    "alertImageGallery": "From gallery",
+    "alertImageCamera": "Take new picture",
+    "alertImageCancel": "Cancel",
+    "imageUploadText": "Add picture (if you get)",
+    "imageSelected": "Picture don select",
+    "saveButton": "Save am",
+    "updateButton": "Change am",
+    "infoText": "Write all di info for your sick animal. Di one wey get mark, you must write am.",
+    "infoTextEdit": "Change di info for your animal. Di one wey get mark, you must write am.",
+    "alertNotConnectedTitle": "You no login",
+    "alertNotConnectedMessage": "You must login before you fit save animal",
+    "alertNotConnectedLogin": "Login",
+    "alertNotConnectedCancel": "Cancel",
+    "alertSuccessTitle": "E don work",
+    "alertSuccessMessage": "Animal don save correct!",
+    "alertUpdateSuccessMessage": "Animal info don change correct!",
+    "alertSuccessOk": "OK",
+    "errorValidation": "Di info wey you write no correct",
+    "errorSessionExpired": "Your time don pass. Abeg login again.",
+    "errorCodeUnique": "Dis code don dey before",
+    "errorDuplicate": "Dis info don dey before",
+    "errorGeneral": "Something no work. Abeg try again.",
+    "errorNetwork": "No connection. Check your internet."
+  },
+  "carnets": {
+    "header": {
+      "title": "Sik Animal Dem"
+    },
+    "search": {
+      "placeholder": "Shek weti dem be or yu kod"
+    },
+    "loading": "Dey lod...",
+    "errors": {
+      "notConnected": "Yu suppose login bifor",
+      "sessionExpired": "Session don finish. Abeg login again.",
+      "loadingError": "Palava hapin for lodin",
+      "networkError": "Netwok palava, abeg tray agen",
+      "retry": "Tray Agen"
+    },
+    "card": {
+      "code": "Kod",
+      "consult": "Si Infomeshon",
+      "edit": "Chenj",
+      "delete": "Delet"
+    },
+    "alert": {
+      "deleteTitle": "Delet Animal",
+      "deleteMessage": "Yu sure say yu wan delet {{animalName}}?",
+      "deleteConfirm": "Delet",
+      "cancel": "Kansul",
+      "successTitle": "Sakas",
+      "deleteSuccess": "Animal don delet sakasfully",
+      "errorTitle": "Palava",
+      "deleteError": "Wi no fit delet di animal"
+    },
+    "empty": {
+      "noAnimalFound": "No animal wey wi fan",
+      "noAnimalRegistered": "No sik animal wey yu registar",
+      "addAnimal": "Ad Animal"
+    },
+    "count": "{{count}} animal{{count, plural, one {} other {dem}}} wey wi fan"
+  },
+  "discussions": {
+    "header": {
+      "title": "Discussions"
+    },
+    "search": {
+      "placeholder": "Find Person"
+    },
+    "loading": "E dey load...",
+    "errors": {
+      "network": "We no fit open your discussions. Network get wahala.",
+      "user_missing": "User details no dey complete."
+    },
+    "empty": {
+      "title": "No discussions yet",
+      "subtitle": "Start new chat",
+      "interlocutor_default": "User"
+    },
+    "alert": {
+      "error_title": "Wahala"
+    }
+  },
+
+  
+
+  
+  
+  "profile_screen": {
+    "header_title": "Yu Pofil",
+    "animal_count": "{count} Animal dem weh yu follow",
+    
+    "sections": {
+      "account": "Akaunt",
+      "preferences": "Ting dem weh yu laik",
+      "others": "Oda Ting dem"
+    },
+    
+    "menu_items": {
+      "my_profile": "Mai Pofil",
+      "my_collars": "Mai Kola dem",
+      "sick_animals": "Mai Sik Animal dem",
+      "notifications": "Notis",
+      "dark_mode": "Daak mod",
+      "guide": "Hau yu fiti yuz am",
+      "customer_service": "Kastomah Sɛvis",
+      "privacy_policy": "Loi foh haid yu ting dem"
+    },
+    
+    "logout_button": "Kɔmɔt",
+    
+    "photo_alert": {
+      "title": "Chenj Pofil Foto",
+      "message": "Pik wan option",
+      "take_photo": "Tɛk Foto",
+      "choose_gallery": "Pik fɔ galɛri",
+      "cancel": "Kansul"
+    },
+    
+    "logout_modal": {
+      "title": "Kɔmɔt",
+      "message": "Yu shua yu want kɔmɔt? Dis no go fit chenj bak.",
+      "cancel": "Kansul",
+      "confirm": "Kɔmɔt naim"
+    }
+  },
+  
+  "products_screen": {
+    "header_title": "Mokine Makɛt",
+    "search_placeholder": "Luk fo",
+    
+    "categories": {
+      "medicaments": "Mɛdisin",
+      "accessoires": "Aksesuri dem",
+      "aliments": "Fud",
+      "vitamines": "Vaitamins",
+      "boeufs": "Noma dem"
+    },
+    
+    "alert": {
+      "delete_title": "Pu komot Prɔdɔkt",
+      "delete_message": "Yu shua yu want pu \"{title}\" komot?",
+      "cancel": "Kansul",
+      "delete_confirm": "Pu komot naim",
+      "delete_success_title": "Gud sɔksɛs",
+      "delete_success_message": "Prɔdɔkt komot gud gud"
+    }
+  },
+  
+  "vet_home_screen": {
+    "header_title": "Afa",
+    "exit_alert": {
+      "title": "Go Komot for App",
+      "message": "Yu shua yu want go komot?",
+      "cancel": "Kansul",
+      "confirm": "Yes"
+    },
+    "stats_cards": {
+      "sick_animals": "Sik Noma dem",
+      "consultations": "Konzulteshon",
+      "products_sold": "Prɔdɔkt dem we Sɛl",
+      "appointments_today": "Rendez-vous fɔ Tude"
+    },
+    "appointments_section": {
+      "title": "Rendez-vous fɔ Tude",
+      "add_button": "Add Rendez-vous",
+      "table_headers": {
+        "name": "Nɛm",
+        "city": "Siti",
+        "day": "De",
+        "time": "Taym"
+      }
+    },
+    "products_section": {
+      "title": "Prɔdɔkt we Sɛl pas"
+    }
+  },
+  "vet_carnet_screen": {
+    "header_title": "Sik Noma dem",
+    "search_placeholder": "Lukot noma, famba, komune...",
+    "loading_text": "De Lɔd...",
+    "error": {
+      "access_denied": "Naat nɔ gree ɔ yu taym dɔn pas.",
+      "network_error": "Netwɔk ɛrɔ, tray bak",
+      "default_error": "Wetin kam we de lɔd nɔ gri",
+      "not_logged_in": "Yu fɔ fɔs log-in",
+      "retry_button": "Tray Bak"
+    },
+    "stats": {
+      "total": "Tɔtal",
+      "sick": "Sik",
+      "in_treatment": "De Get Tritmɛnt",
+      "cured": "Dɔn Gɛt Hɛlt"
+    },
+    "animal_card": {
+      "code": "Kod",
+      "status": {
+        "sick": "Sik",
+        "in_treatment": "De Trit",
+        "cured": "Dɔn Wɛl",
+        "undefined": "Nɔ Dei"
+      },
+      "action_button": "Luk Dɔsiye"
+    },
+    "list_info": {
+      "count_singular": "{{count}} noma fɔn",
+      "count_plural": "{{count}} noma dem fɔn",
+      "empty_search": "Nɔ fɔn ɛni noma",
+      "empty_data": "Nɔ sik noma dɔn rejista"
+    }
+  },
+  
+  "detail_vet_screen": {
+    "header_title": "Sikina Animol",
+    "main_info": {
+      "code_label": "Kodi",
+      "sex_male": "Man",
+      "sex_female": "Woman",
+      "sex_label": "Seksi",
+      "added_on_label": "Dem We Put-am"
+    },
+    "status_section": {
+      "title": "Helti Status",
+      "change_label": "Chenji Status Go:",
+      "status_malade": "Sik",
+      "status_en_traitement": "De Trenment",
+      "status_gueri": "Kwen-am",
+      "status_undefined": "No Get"
+    },
+    "symptoms_section": {
+      "title": "Simptom We Ai Si"
+    },
+    "breeder_section": {
+      "title": "Kabaaru Joom Animol",
+      "full_name": "Full Nem",
+      "phone": "Foun",
+      "email": "Email",
+      "location": "Weda"
+    },
+    "actions": {
+      "call": "Kol",
+      "consult": "Luk-am"
+    },
+    "alerts": {
+      "update_title": "Chenji Status",
+      "update_message": "Yu go chenji animal status go \"{{nouvelEtat}}\" ?",
+      "cancel": "Kansul",
+      "confirm": "Konfim",
+      "success_title": "A Don Du-am",
+      "success_message": "Status don chenji fain fain",
+      "call_error": "No fit open foun aplikeshen",
+      "map_error": "No fit open map aplikeshen",
+      "network_error": "Netwoork wahala, tray agen",
+      "error_title": "Error",
+      "update_error_default": "No fit chenji status"
+    }
+  },
+  
+  "add_screen": {
+    "title": "Add animal",
+    "placeholder": "5573hhhfeh88",
+    "new": "New one",
+    "old": "Old one"
+  
+},
+ "mesColliers": {
+    "title": "My Collars",
+    "emptyState": {
+      "title": "No collar dey connect",
+      "message": "Abeg connect your collars so you go dey receive vital data from your animals",
+      "addButton": "Add collar"
+    },
+    "add_collar_placeholder": "Put collar number",
+    "add": "Add"
+  },
+  
+  "policy": {
+    "title": "Privacy Policy",
+    "intro": "For {{appName}}, your data na big-important tin. As you dey use our app, you agree say we fit collect and use some information wey go help make your experience better and make di service work well.",
+    "appName": "MOKINE",
+    "section1": {
+      "title": "1. Wetin we dey collect",
+      "items": [
+        "Pictures and data of your animals wey you send for pre-diagnosis.",
+        "Location data (only if you turn on location).",
+        "Basic account information (name, phone, email)."
+      ]
+    },
+    "section2": {
+      "title": "2. How we take use your data",
+      "intro": "We dey use your data to:",
+      "items": [
+        "Give pre-diagnosis and recommendations.",
+        "Improve our service.",
+        "Connect farmers and veterinarians."
+      ]
+    },
+    "section3": {
+      "title": "3. How we dey share your data",
+      "text1": "We fit share your data only with partnered veterinarians, and na only when you request follow-up.",
+      "text2": "We no dey sell your information give anybody."
+    },
+    "section4": {
+      "title": "4. Security",
+      "text": "We dey use strong technical measures to protect your data from people wey no suppose get am."
+    },
+    "section5": {
+      "title": "5. Your rights",
+      "text": "Anytime, you fit ask for your data, change am, or tell make we delete am through the app."
+    }
+  },
+  
+  "services": {
+    "title": "Customer Service",
+    "contacts": {
+      "whatsapp": {
+        "title": "WhatsApp Number",
+        "content": "(+237 696317216)"
+      },
+      "email": {
+        "title": "We Email",
+        "content": "contact@mokine.com"
+      },
+      "website": {
+        "title": "We Website Link",
+        "content": "https://mokine.netlify.app"
+      },
+      "facebook": {
+        "title": "We Facebook Page Link",
+        "content": "facebook.com/mokinevet"
+      },
+      "linkedin": {
+        "title": "We LinkedIn Page Link",
+        "content": "linkedin.com/company/mokine"
+      }
+    }
+  },
+  
+  "profilvet": {
+    "title": "Profile",
+    "photoModal": {
+      "title": "Change profile picture",
+      "subtitle": "Choose one option",
+      "takePhoto": "Take photo",
+      "chooseGallery": "Choose from gallery",
+      "cancel": "Cancel"
+    },
+    "photoMessages": {
+      "error": "Error",
+      "cannotSelect": "We no fit select di picture.",
+      "success": "Success",
+      "updated": "Profile picture don update!",
+      "updateFailed": "We no fit update di picture.",
+      "cannotSave": "We no fit save di picture."
+    },
+    "sections": {
+      "account": {
+        "title": "Account",
+        "myProfile": "My profile",
+        "myConsultations": "My consultations"
+      },
+      "preferences": {
+        "title": "Preferences",
+        "notifications": "Notifications",
+        "darkMode": "Dark mode"
+      },
+      "others": {
+        "title": "Others",
+        "userGuide": "User guide",
+        "customerService": "Customer service",
+        "privacyPolicy": "Privacy policy"
+      }
+    },
+    "logout": {
+      "button": "Logout",
+      "modalTitle": "Logout",
+      "modalMessage": "Yu sure say yu wan logout? Dis action no fit reverse.",
+      "cancel": "Cancel",
+      "confirm": "Logout"
+    }
+  },
+  
+  "payement": {
+    "title": "Orange Money Payment",
+    "securePayment": "Secure payment",
+    "orderSummary": {
+      "title": "Order Summary"
+    },
+    "paymentDetails": {
+      "title": "Payment Details",
+      "totalAmount": "Total Amount"
+    },
+    "form": {
+      "phoneLabel": "Orange Money Number",
+      "confirmPhoneLabel": "Confirm number",
+      "required": "*",
+      "phonePlaceholder": "6 XX XX XX XX",
+      "infoMessage": "Yu go receive notification for yi phone to confirm di payment"
+    },
+    "security": {
+      "message": "100% secure payment with Orange Money"
+    },
+    "buttons": {
+      "pay": "Continue to payment",
+      "processing": "Dey process..."
+    },
+    "help": {
+      "text": "Yu need help? Contact Orange Money customer service"
+    },
+    "alerts": {
+      "error": "Error",
+      "fillAllFields": "Please fill all di fields",
+      "phoneNotMatch": "Di phone numbers no be di same",
+      "invalidPhone": "Invalid phone number",
+      "paymentInitiated": "Payment don start",
+      "confirmMessage": "Please dial #150*50# for yi Orange Money phone to confirm payment",
+      "ok": "OK"
+    }
+  },
+  
+  "veterinaires": {
+    "title": "Animal Doctors",
+    "search": {
+      "placeholder": "Search"
+    },
+    "card": {
+      "prefix": "Dr",
+      "certified": "Certified Animal Doctor",
+      "experience": "{{count}} year experience",
+      "experience_plural": "{{count}} years experience",
+      "moreButton": "Know more"
+    },
+    "loading": {
+      "text": "Dey load animal doctors..."
+    },
+    "error": {
+      "title": "Error",
+      "prefix": "Error:",
+      "cannotLoad": "We no fit load di list of animal doctors.",
+      "cannotConnect": "We no fit connect to server to load animal doctors.",
+      "serverError": "We no fit connect to di server.",
+      "retryButton": "Go back"
+    },
+    "empty": {
+      "text": "No animal doctor find."
+    }
+  },
+  
+  "prediagnostic": {
+    "title": "Mokine AI",
+    "welcome": {
+      "question": "How I fit help yu?",
+      "subtitle": "Choose analysis model"
+    },
+    "input": {
+      "placeholder": "Message Mokine AI...",
+      "disclaimer": "Mokine AI fit make mistake"
+    },
+    "modals": {
+      "chooseModel": {
+        "title": "Choose analysis model",
+        "feet": {
+          "title": "Feet analysis",
+          "description": "Detect hoof problems"
+        },
+        "skin": {
+          "title": "Skin analysis",
+          "description": "Find skin sickness"
+        },
+        "mouth": {
+          "title": "Mouth analysis",
+          "description": "Check teeth health"
+        }
+      },
+      "imageSource": {
+        "title": "Choose source",
+        "camera": {
+          "title": "Take photo",
+          "description": "Use camera"
+        },
+        "gallery": {
+          "title": "Choose from gallery",
+          "description": "Select existing photo"
+        }
+      }
+    },
+    "sidebar": {
+      "title": "History",
+      "newChat": "New chat"
+    },
+    "analysis": {
+      "symptoms": "Symptoms Analysis",
+      "severity": "Severity:",
+      "probableDisease": "Probable Sickness",
+      "detailedDiagnosis": "Detailed Diagnosis",
+      "immediateAdvice": "Immediate Advice 📋",
+      "finalRecommendation": "Final Recommendation",
+      "contactVet": "Contact animal doctor",
+      "unknown": "Unknown",
+      "noDetection": "No clear detection.",
+      "noDescription": "AI no give detailed description.",
+      "defaultRecommendation": "Please consult animal doctor for final diagnosis."
+    },
+    "imageAnalysis": {
+      "feet": {
+        "title": "Feet analysis",
+        "confidence": "Confidence:",
+        "unknownKey": "Unknown Key",
+        "unknownValue": "Unknown Value"
+      },
+      "skin": {
+        "title": "Skin condition:",
+        "confidence": "Confidence:",
+        "message": "Message",
+        "noMessage": "No message.",
+        "advice": "Advice",
+        "noAdvice": "No advice.",
+        "reassurance": "Reassurance"
+      },
+      "mouth": {
+        "title": "Diagnosis:",
+        "confidence": "Confidence:",
+        "causes": "Causes",
+        "unknownCause": "Unknown cause",
+        "advice": "Advice",
+        "noAdvice": "No advice.",
+        "prevention": "Prevention",
+        "unknownPrevention": "Unknown prevention"
+      }
+    }
+  },
+  
+  "info": {
+    "headerTitle": "Sik animal",
+    "especePlaceholder": "Weti kain animal (exemple: Kowh, Kaaw, Piki kaaw)",
+    "especeError": "Yu go tok weti kain animal i bi",
+    "codePlaceholder": "Yuniq numba (if yu want)",
+    "sexePlaceholder": "Shus i sei man or wuman",
+    "sexeError": "Yu go tok if animal i bi man or wuman",
+    "sexeMale": "Man",
+    "sexeFemelle": "Wuman",
+    "symptomePlaceholder": "Tok weti di hapun fo animal",
+    "symptomeError": "Yu go tok weti di hapun fo animal",
+    "imageUploadText": "Put animal foto",
+    "imageSelected": "Foto don land ✅",
+    "saveButton": "Sev",
+    "infoText": "Di yuniq numba go helep yu no yi animal fayn fayn.",
+    "alertNotConnectedTitle": "Yu no konnect",
+    "alertNotConnectedMessage": "Yu go konnect bifo yu fit put animal",
+    "alertNotConnectedLogin": "Konnect",
+    "alertNotConnectedCancel": "Lef am",
+    "alertSuccessTitle": "I don wok",
+    "alertSuccessMessage": "Sik animal don sev fayn",
+    "alertSuccessOk": "Ok",
+    "alertImageTitle": "Put foto",
+    "alertImageMessage": "Shus wia yu wan tek foto",
+    "alertImageGallery": "Galeri",
+    "alertImageCamera": "Kamera",
+    "alertImageCancel": "Lef am",
+    "errorValidation": "Palava wit di tins we yu put",
+    "errorSessionExpired": "Yi taym don pass. Abeg konnect bak.",
+    "errorCodeUnique": "Di yuniq numba go bi numba onli. Put numba nating.",
+    "errorDuplicate": "Dis yuniq numba don dey. Abeg put oda one.",
+    "errorGeneral": "Palava hapun wen wi wan sev. Abeg shek wetin yu put.",
+    "errorNetwork": "Internet palava, abeg trai igen"
+  },
+  
+  "marketplace": {
+    "headerTitle": "Mokine Market",
+    "searchPlaceholder": "Search",
+    "categories": {
+      "medicaments": "Medicine",
+      "accessoires": "Tins we yu fit yus",
+      "aliments": "Chop",
+      "vitamines": "Vitamin"
+    },
+    "products": {
+      "cyclofin": "Cyclofin",
+      "diphteria": "Diphteria",
+      "vitamineC": "Vitamin C",
+      "ixine": "Ixine",
+      "vermifuge": "Wom medicine",
+      "feedia": "Feedia",
+      "aliments": "Chop",
+      "vidboo": "Vidboo"
+    },
+    "locations": {
+      "nord": "Nort Cameroon",
+      "extremeNord": "Far Nort Cameroon",
+      "adamaoua": "Adamawa Cameroon",
+      "est": "East Cameroon",
+      "centre": "Centre Cameroon",
+      "sud": "Sout Cameroon"
+    },
+    "currency": "F CFA"
+  },
+  
+  "marketplacevet": {
+    "headerTitle": "Put Produ Fo Sell",
+    "photoLabel": "Produ foto *",
+    "photoUploadText": "Put foto",
+    "photoUploadSubtext": "Format: JPG, PNG (Max 5MB)",
+    "productNameLabel": "Produ nem *",
+    "productNamePlaceholder": "Example: Ivermectin 1% - 50ml",
+    "categoryLabel": "Kategori *",
+    "categories": {
+      "medicaments": "Medicine",
+      "vaccins": "Vaksin",
+      "equipements": "Ikyuipment",
+      "supplements": "Supliment",
+      "antiparasitaires": "Wom medicine",
+      "produitsSoin": "Kia produ"
+    },
+    "priceLabel": "Prais (F CFA) *",
+    "pricePlaceholder": "50 000",
+    "stockLabel": "How meni yu get *",
+    "stockPlaceholder": "100",
+    "descriptionLabel": "Produ deskripshon",
+    "descriptionPlaceholder": "Tok weti di produ bi, how fo yus am, wetin i fit helep...",
+    "infoTitle": "Tip fo gud sell",
+    "infoText": "• Klia produ foto\n• Gud prais\n• Tok evritin well well\n• Put korrect numba we yu get",
+    "publishButton": "Publish produ",
+    "myProductsLink": "Si ma produ we a don publish",
+    "alertImageTitle": "Shus foto",
+    "alertImageMessage": "Dis tin fo shus foto go wok sote",
+    "alertErrorTitle": "Palava",
+    "alertErrorMessage": "Abeg put all di tin we get * mark",
+    "alertSuccessTitle": "I don wok",
+    "alertSuccessMessage": "Produ don publish fayn!"
+  },
+  
+  "editervet": {
+    "headerTitle": "Change my info",
+    "loadingText": "E dey load...",
+    "photoHint": "Touch di icon make you change picture",
+    "alertPhotoTitle": "Change picture",
+    "alertPhotoMessage": "Choose wey you wan take",
+    "alertPhotoGallery": "From gallery",
+    "alertPhotoCamera": "Take new picture",
+    "alertPhotoCancel": "Cancel",
+    "sectionGeneralInfo": "General Information",
+    "sectionProfessionalInfo": "Professional Information",
+    "namePlaceholder": "Full name",
+    "phonePlaceholder": "Phone number",
+    "regionPlaceholder": "Choose your region",
+    "cityPlaceholder": "Choose your town",
+    "languagePlaceholder": "Choose language",
+    "languages": {
+      "francais": "French",
+      "anglais": "English",
+      "fulfulbe": "Fulfulde",
+      "pidgin": "Pidgin"
+    },
+    "currentLanguage": "Language wey you dey use now",
+    "vetCodePlaceholder": "Vet code",
+    "experiencePlaceholder": "Years wey you don work",
+    "consultationsPlaceholder": "How many people you don treat",
+    "nameError": "You must write your name",
+    "phoneErrorRequired": "You must write your phone number",
+    "phoneErrorInvalid": "Phone number must get at least 9 numbers",
+    "experienceError": "Experience must be number",
+    "consultationsError": "Number of consultations must be number",
+    "vetCodeError": "Vet code dey important",
+    "saveButton": "Save changes",
+    "alertSuccessTitle": "E don work",
+    "alertSuccessMessage": "Your info don change correct!",
+    "alertSuccessButton": "OK",
+    "alertErrorTitle": "Problem",
+    "alertErrorMessage": "We no fit load di info",
+    "errorValidation": "Di info wey you write no correct",
+    "errorSessionExpired": "Your time don pass. Abeg login again.",
+    "errorNetwork": "No connection. Check your internet.",
+    "infoTextVet": "Change your personal and work info. Dis info na im di farmers go see.",
+    "infoTextRegular": "Change your personal info. Dis info go help us make your experience better."
+  },
+  
+  "consultation": {
+    "headerTitle": "Niu Konsulteshon",
+    "breederSectionTitle": "Fama",
+    "animalSectionTitle": "Animal Infomeshon",
+    "symptomsSectionTitle": "Sik we animal get",
+    "prescriptionSectionTitle": "Medisin",
+    "especeLabel": "Weti kain animal",
+    "especePlaceholder": "Example: Kowh, Ship, Got...",
+    "especeError": "Yu go tok weti kain animal",
+    "sexeLabel": "Man or Wuman",
+    "sexeMale": "Man",
+    "sexeFemelle": "Wuman",
+    "symptomsLabel": "Weti sik we yu si",
+    "symptomsPlaceholder": "Tok di sik we yu si fo animal...",
+    "symptomsError": "Yu go tok di sik",
+    "prescriptionLabel": "Medisin we yu gi",
+    "prescriptionPlaceholder": "Medisin, how fo tek am, how long...",
+    "prescriptionError": "Yu go rait di medisin",
+    "infoBoxText": "Di konsulteshon det go sev automatik",
+    "submitButton": "Sev konsulteshon",
+    "alertErrorTitle": "Palava",
+    "alertErrorMessage": "Abeg put all di tin we get * mark",
+    "alertConfirmTitle": "Konfam sei yu wan add",
+    "alertConfirmMessage": "Yu shua sei yu wan add dis konsulteshon?",
+    "alertConfirmCancel": "Lef am",
+    "alertConfirmButton": "Konfam",
+    "alertSuccessTitle": "I don wok",
+    "alertSuccessMessage": "Konsulteshon don add fayn",
+    "alertSuccessButton": "Ok",
+    "errorPermission": "Yu no get pamishan",
+    "errorValidation": "Palava wit di data",
+    "errorNetwork": "Internet palava, abeg trai igen",
+    "errorGeneral": "Wi no fit add konsulteshon"
+  },
+  
+  "mescarnets": {
+    "headerTitle": "Ma Konsulteshon",
+    "loadingText": "I di load...",
+    "searchPlaceholder": "Search",
+    "countSingular": "konsulteshon don fayn",
+    "countPlural": "konsulteshon dem don fayn",
+    "consultationDate": "Konsulteshon fo",
+    "dateUnavailable": "Det no dey",
+    "dateInvalid": "Det no korrect",
+    "emptySearchText": "No konsulteshon fayn",
+    "emptyDefaultText": "No konsulteshon don sev",
+    "addConsultationButton": "Add konsulteshon",
+    "errorMustLogin": "Yu go log in",
+    "errorSessionExpired": "Yi taym don pass. Abeg log in bak.",
+    "errorLoading": "Palava fo load",
+    "errorNetwork": "Internet palava, abeg trai igen",
+    "retryButton": "Trai igen"
+  },
+  
+  "notifications": {
+    "title": "Notifications",
+    "searchPlaceholder": "Find notification",
+    "emptyTitle": "No alert dey",
+    "emptyMessage": "You never get any notification for now. Alerts about your animals go show here."
+  },
+  "paramnotif": {
+    "title": "Notifications",
+    "soundMessages": {
+      "title": "Message sound",
+      "subtitle": "Play sound for messages wey dey come and wey dey go out"
+    },
+    "reminders": {
+      "title": "Reminders",
+      "subtitle": "Get reminders sometimes about messages wey you never read, missed calls or new features"
+    },
+    "importantNotifications": {
+      "title": "Important priority notifications",
+      "subtitle": "Show notification previews for top of screen"
+    },
+    "reactionNotifications": {
+      "title": "Reaction notifications",
+      "subtitle": "Show notifications for reactions to messages wey you send"
+    },
+    "calls": {
+      "title": "Calls",
+      "ringtone": {
+        "title": "Ringtone",
+        "subtitle": "Default ringtone"
+      },
+      "vibrate": {
+        "title": "Vibrate",
+        "subtitle": "Default"
+      }
+    }
+  },
+  
+  "produits": {
+    "title": "Mokine Market",
+    "searchPlaceholder": "Search",
+    "categories": {
+      "medicaments": "Medicine",
+      "accessoires": "Accessories",
+      "aliments": "Food",
+      "vitamines": "Vitamins"
+    },
+    "products": {
+      "cyclofin": "Cyclofin",
+      "diphteria": "Diphtheria",
+      "vitaminec": "Vitamin C",
+      "ixine": "Ixine",
+      "vermifuge": "Worm medicine",
+      "feedia": "Feedia",
+      "aliments": "Food",
+      "vidboo": "Vidboo"
+    },
+    "locations": {
+      "nord": "North Cameroon",
+      "extremeNord": "Far North Cameroon",
+      "adamaoua": "Adamawa Cameroon",
+      "est": "East Cameroon",
+      "centre": "Centre Cameroon",
+      "sud": "South Cameroon"
+    },
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteTitle": "Delete product",
+      "deleteMessage": "You sure say you wan delete \"{{productName}}\"?",
+      "cancel": "Cancel",
+      "confirm": "Delete",
+      "successTitle": "Success",
+      "successMessage": "Product don delete successfully"
+    }
+  },
+  "history": {
+    "title": "History",
+    "searchPlaceholder": "Search",
+    "animalName": "Cow {{id}}",
+    "conditions": {
+      "fievreAfteuse": "foot and mouth disease"
+    },
+    "status": {
+      "malade": "Sick",
+      "gueri": "Don heal",
+      "mort": "Don die"
+    }
+  },
+  "bottomTab": {
+    "home": "Home",
+    "discussion": "Chat",
+    "marketplace": "Market"
+  },
+  "contactvet": {
+    "unknownVet": "Dokta we wi no sabi",
+    "phone": "Telefon",
+    "message": "Message",
+    "audio": "Audio",
+    "video": "Video",
+    "description": "Na mi bi Dr {{name}}, dokta fo animal we sabi treat cow sickness dem and tropical sickness dem. For more than 02 years, a di help farmers fo make dem animals strong and produce fine. A di focus on treatment we e cheap, e easy, and e fit for farm work.",
+    "expertiseTitle": "Weti A Sabi Do Well",
+    "expertise1": "• Find sickness and treat am",
+    "expertise2": "• Vaccination and health checkup",
+    "expertise3": "• Animal reproduction health and feeding",
+    "expertise4": "• Advice for modern farming",
+    "locationTitle": "Where A Dey",
+    "locationText": "A dey available for all Cameroon through Mokine app",
+    "addFavorite": "Put for favorite",
+    "rateMe": "Rate me"
+  },
+  
+  "detailConsultation": {
+    "headerTitle": "Consultation Details",
+    "shareTitle": "Consultation details",
+    "shareHeader": "📋 CONSULTATION DETAILS",
+    "shareDate": "📅 Date",
+    "shareAt": "for",
+    "shareBreeder": "Farmer",
+    "shareVet": "Dokta",
+    "shareTel": "Phone",
+    "shareAnimal": "🐾 ANIMAL",
+    "shareSpecies": "Type",
+    "shareSex": "Sex",
+    "shareMale": "Male",
+    "shareFemale": "Female",
+    "shareBreed": "Breed",
+    "shareAge": "Age",
+    "shareSymptoms": "🩺 SICKNESS SIGN DEM",
+    "shareNone": "None",
+    "shareDiagnosis": "📋 WETIN E BI",
+    "sharePrescription": "💊 MEDICINE",
+    "shareRecommendations": "💡 ADVICE",
+    "shareRef": "Ref",
+    "shareError": "Error",
+    "shareErrorMessage": "We no fit share the info",
+    "breederInfo": "Farmer Information",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Location",
+    "consultingVet": "Dokta We Check Am",
+    "doctor": "Dokta",
+    "specialty": "Specialty",
+    "animalInfo": "Animal Information",
+    "species": "Type",
+    "notSpecified": "Dem no talk am",
+    "sex": "Sex",
+    "male": "Male",
+    "female": "Female",
+    "breed": "Breed",
+    "age": "Age",
+    "observedSymptoms": "Sickness Sign We Dem See",
+    "noSymptoms": "No sickness sign",
+    "diagnosis": "Wetin E Bi",
+    "medicalPrescription": "Medicine Prescription",
+    "noPrescription": "No prescription",
+    "recommendations": "Advice",
+    "consultationDate": "Consultation date",
+    "time": "Time",
+    "breederNote": "Follow the dokta im prescription and advice well well so dat your animal go dey healthy.",
+    "na": "N/A",
+    "dr": "Dr."
+  },
+  "edit_profile": {
+    "header_title": "Change my info",
+    "loading": "E dey load...",
+    "photo": {
+      "hint": "Touch di icon make you change picture",
+      "alert_title": "Change picture",
+      "alert_message": "Choose wey you wan take",
+      "gallery": "From gallery",
+      "camera": "Take new picture",
+      "cancel": "Cancel"
+    },
+    "fields": {
+      "name": "Full name",
+      "phone": "Phone number",
+      "region_placeholder": "Choose your region",
+      "city_placeholder": "Choose your town",
+      "language_placeholder": "Choose language",
+      "language_fr": "French",
+      "language_en": "English",
+      "language_ff": "Fulfulde",
+      "language_pid": "Pidgin"
+    },
+    "validation": {
+      "name_required": "You must write your name",
+      "phone_required": "You must write your phone number",
+      "phone_invalid": "Phone number must get at least 9 numbers"
+    },
+    "buttons": {
+      "save": "Save changes"
+    },
+    "success": {
+      "title": "E don work",
+      "message": "Your info don change correct!",
+      "ok": "OK"
+    },
+    "api_errors": {
+      "load_title": "Problem",
+      "load_fail": "We no fit load di info",
+      "validation_default": "Di info wey you write no correct",
+      "expired_session": "Your time don pass. Abeg login again.",
+      "generic": "Something no work. Abeg try again.",
+      "network_fail": "No connection. Check your internet."
+    },
+    "info": {
+      "message": "Change your personal info. Dis info go help us make your experience better.",
+      "current_language": "Language wey you dey use now"
+    }
+  },
+  "localisation": {
+    "title": "Location",
+    "alert": {
+      "title": "No position dey available",
+      "message": "Abeg connect your collars to your animals so you go dey receive their positions",
+      "button": "OK"
+    },
+    "location": {
+      "region": "Littoral",
+      "city": "Douala"
+    }
+  },
+  "guide": {
+    "title": "How To Use Am",
+    "intro": {
+      "title": "Welcome to Cattle Collar Tracker",
+      "description": "This guide go show you step by step how to use the connected collar well well and check your cattle health for real-time."
+    },
+    "sections": {
+      "steps": "How To Use",
+      "parameters": "Health Things",
+      "tips": "Good Advice"
+    },
+    "steps": {
+      "step1": {
+        "title": "Write Cattle Name",
+        "description": "Put your animal special ID",
+        "detail1": "Click on 'Connect Collar' button",
+        "detail2": "Write the cattle ID (like: Cow-001)",
+        "detail3": "Choose the type: Cow, Bull, or Small Cow"
+      },
+      "step2": {
+        "title": "Connect LoRaWAN",
+        "description": "Connect with the collar",
+        "detail1": "Make sure Bluetooth don on for your phone",
+        "detail2": "The collar must dey near (less than 10 meters)",
+        "detail3": "E go connect automatic after you confirm"
+      },
+      "step3": {
+        "title": "Check the Data",
+        "description": "See health information live",
+        "detail1": "Body heat dey update every 3 seconds",
+        "detail2": "Heart beat for beats per minute",
+        "detail3": "How e dey move with picture wey show am",
+        "detail4": "Chewing cud to know if belle get problem"
+      },
+      "step4": {
+        "title": "Alerts and Warnings",
+        "description": "Get alert if something no normal",
+        "detail1": "Red alert for body heat or heart beat wey no normal",
+        "detail2": "Orange alert for heat detection (cows)",
+        "detail3": "Sound and picture warnings make you take quick action"
+      },
+      "step5": {
+        "title": "GPS Location",
+        "description": "Track where your cattle dey",
+        "detail1": "Correct GPS coordinates dey show live",
+        "detail2": "Button to open map and see where e dey"
+      }
+    },
+    "parameters": {
+      "normalLabel": "Normal",
+      "alertLabel": "Problem Dey",
+      "temperature": {
+        "name": "Body Heat",
+        "normal": "37.5°C - 39.5°C",
+        "alert": "> 40°C or < 37.5°C (E fit sick)"
+      },
+      "heartRate": {
+        "name": "Heart Beat",
+        "normal": "50 - 90 bpm",
+        "alert": "> 90 bpm or < 50 bpm (E get stress or heart problem)"
+      },
+      "rumination": {
+        "name": "Chewing Cud",
+        "normal": "E dey chew regularly",
+        "alert": "E no dey chew > 4 hours (Belle fit get problem)"
+      }
+    },
+    "tips": {
+      "tip1": {
+        "title": "Check Every Day",
+        "description": "Look the data at least one time for day to quickly see any health problem."
+      },
+      "tip2": {
+        "title": "Collar Battery",
+        "description": "Charge the collar every week. Low battery fit stop the data from coming."
+      },
+      "tip3": {
+        "title": "Bluetooth Distance",
+        "description": "Stay near (10-15 meters) for good connection and correct data."
+      },
+      "tip4": {
+        "title": "Call Vet Doctor",
+        "description": "If alert dey show plenty times, go see vet doctor quick quick for correct checking."
+      }
+    },
+    "support": {
+      "title": "You Need Help?",
+      "description": "Our support team dey ready to answer all your questions.",
+      "button": "Contact Support"
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+  

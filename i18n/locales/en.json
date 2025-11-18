@@ -1,0 +1,1283 @@
+{
+  "language": {
+    "title": "Language Selection",
+    "subtitle": "To continue, you must choose your preferred language",
+    "french": "Français",
+    "english": "English",
+    "fulfulde": "Fulfuldé",
+    "pidgin": "Pidgin"
+  },
+  "onboarding": {
+    "screen1": {
+      "title": "Protect your animals even from afar",
+      "subtitle": "Animal diseases strike without warning. Every loss is a hard blow to your family and community."
+    },
+    "screen2": {
+      "title": "A veterinarian always by your side",
+      "subtitle": "With Mokine, benefit from veterinary expertise directly on your phone. No need to wait, help is at your fingertips."
+    },
+    "screen3": {
+      "title": "Welcome to Mokine",
+      "signup": "Sign Up",
+      "login": "Log In"
+    },
+    "skip": "Skip",
+    "next": "Next"
+  },
+  "auth": {
+    "signup": {
+      "title": "Sign Up",
+      "subtitle": "Create an account and join",
+      "mokine": "Mokine",
+      "step1": "Step 1",
+      "step2": "Step 2",
+      "name": "Enter your name",
+      "status": "Choose your status",
+      "veterinarian": "Veterinarian",
+      "farmer": "Farmer",
+      "email": "Enter your email",
+      "password": "Enter your password",
+      "confirmPassword": "Confirm your password",
+      "region": "Choose a region",
+      "city": "Choose a city",
+      "phone": "Enter your phone number",
+      "nextButton": "Next",
+      "signupButton": "Sign Up",
+      "signingUp": "Signing up",
+      "alreadyHaveAccount": "Already have an account?",
+      "loginLink": "Log in"
+    },
+    "login": {
+  "title": "Log In",
+  "subtitle": "Great to have you back with us",
+  "email": "Enter your email",
+  "password": "Enter your password",
+  "rememberMe": "Remember me",
+  "forgotPassword": "forgot password?",
+  "loginButton": "Log In",
+  "loggingIn": "Logging in...",
+  "noAccount": "Don't have an account?",
+  "signupLink": "Create account",
+  "errors": {
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email format",
+    "passwordRequired": "Password is required",
+    "invalidCredentials": "Invalid credentials",
+    "networkError": "Network error, please try again"
+  }
+},
+"forgotPassword": {
+  "title": "Forgot Password",
+  "subtitle": "Enter your email address,\nWe will send you a verification code.",
+  "emailPlaceholder": "Email address",
+  "continueButton": "Continue",
+  "errors": {
+    "emailRequired": "Email address is required",
+    "serverError": "Unable to connect to server"
+  }
+},
+"resetPassword": {
+  "title": "Reset Password",
+  "subtitle": "Enter your new password.",
+  "passwordPlaceholder": "Enter your password",
+  "confirmPasswordPlaceholder": "Confirm your password",
+  "continueButton": "Continue",
+  "errors": {
+    "passwordRequired": "Please enter a password.",
+    "passwordsMismatch": "Passwords do not match.",
+    "serverError": "Server connection error."
+  }
+},
+"passwordResetSuccess": {
+  "title": "Reset Password",
+  "message": "Your password has been reset successfully",
+  "continueButton": "Continue"
+},
+
+    "verifyEmail": {
+      "title": "Code Verification",
+      "subtitle": "A verification code has been sent to the following address: ",
+      "codePlaceholder": "Enter the 4-digit code",
+      "continueButton": "Continue",
+      "noCode": "I didn't receive the code. Resend?",
+      "errors": {
+        "codeRequired": "Please enter the verification code.",
+        "invalidCode": "Invalid code, please try again!",
+        "verificationError": "Verification error",
+        "connectionError": "Server connection error",
+        "resendError": "Could not resend the code"
+      },
+      "success": {
+        "resendSuccess": "A new code has been sent!"
+      }
+    },
+    "verifyAccount": {
+  "title": "Verification",
+  "subtitle": "Enter the 4-digit code sent to your email address.",
+  "codePlaceholder": "Enter the code",
+  "continueButton": "Continue",
+  "noCodePrefix": "Didn't receive a code?",
+  "resendLink": "Resend",
+  "errors": {
+    "codeRequired": "Please enter the code.",
+    "invalidCode": "Invalid code",
+    "verificationError": "An error occurred during verification",
+    "genericError": "Error"
+  }
+},
+"verifyPasswordCode": {
+  "title": "Verify Code",
+  "subtitle": "Enter the verification code sent to your email.",
+  "codePlaceholder": "Verification code",
+  "continueButton": "Continue",
+  "noCode": "Didn't receive a code?",
+  "resend": "Resend code"
+},
+    
+    "errors": {
+      "nameRequired": "Name is required",
+      "statusRequired": "Status is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Email is not valid",
+      "passwordRequired": "Password is required",
+      "passwordTooShort": "Password must be at least 6 characters",
+      "confirmPasswordRequired": "Please confirm your password",
+      "passwordsMismatch": "Passwords do not match",
+      "regionRequired": "Region is required",
+      "cityRequired": "City is required",
+      "phoneRequired": "Phone number is required",
+      "phoneTooShort": "Phone number must be at least 9 digits",
+      "signupError": "An error occurred during sign up"
+    }
+  },
+  
+"home": {
+    "greeting": "Hello,",
+    "progress": {
+      "label": "Animals"
+    },
+    "dashboard": {
+      "underSurveillance": "Under surveillance",
+      "healthyAlert": "Health alert"
+    },
+    "collars": {
+      "title": "Collar",
+      "noSignal": "No signal",
+      "activity": {
+        "active": "Active",
+        "inactive": "Inactive"
+      }
+    },
+    "regions": {
+      "extremeNord": "Far North",
+      "centre": "Center",
+      "littoral": "Littoral",
+      "ouest": "West"
+    },
+    "seeMore": "See more",
+    "actions": {
+      "mokineIA": "Mokine AI",
+      "sickAnimals": "Sick animals",
+      "map": "Map"
+    },
+    "alert": {
+      "title": "Exit application",
+      "message": "Do you really want to exit the application?",
+      "cancel": "Cancel",
+      "confirm": "Exit"
+    },
+    "modal": {
+      "title": "No collar connected",
+      "message": "Please put your collar on the animal to receive its data in real time",
+      "button": "OK"
+    },
+    "connectionAlert": {
+      "title": "No collar connected"
+    }
+  },
+  
+  
+   "infoAnim": {
+    "headerTitle": "Add an animal",
+    "headerTitleEdit": "Edit animal",
+    "especePlaceholder": "Animal species (e.g.: Cattle, Sheep...)",
+    "especeError": "Please enter the animal species",
+    "codePlaceholder": "Unique code (optional)",
+    "sexePlaceholder": "Select sex",
+    "sexeError": "Please select the sex",
+    "sexeMale": "Male",
+    "sexeFemelle": "Female",
+    "etatPlaceholder": "Health status",
+    "etatError": "Please select a status",
+    "etatMalade": "Sick",
+    "etatTraitement": "Under treatment",
+    "etatGueri": "Recovered",
+    "symptomePlaceholder": "Describe the observed symptoms...",
+    "symptomeError": "Please describe the symptoms",
+    "alertImageTitle": "Add a photo",
+    "alertImageMessage": "Choose an option",
+    "alertImageGallery": "Gallery",
+    "alertImageCamera": "Camera",
+    "alertImageCancel": "Cancel",
+    "imageUploadText": "Add a photo (optional)",
+    "imageSelected": "Photo selected",
+    "saveButton": "Save",
+    "updateButton": "Update",
+    "infoText": "Fill in your sick animal's information. Marked fields are mandatory.",
+    "infoTextEdit": "Edit your animal's information. Marked fields are mandatory.",
+    "alertNotConnectedTitle": "Not connected",
+    "alertNotConnectedMessage": "You must be logged in to register an animal",
+    "alertNotConnectedLogin": "Log in",
+    "alertNotConnectedCancel": "Cancel",
+    "alertSuccessTitle": "Success",
+    "alertSuccessMessage": "Animal registered successfully!",
+    "alertUpdateSuccessMessage": "Animal updated successfully!",
+    "alertSuccessOk": "OK",
+    "errorValidation": "Data validation error",
+    "errorSessionExpired": "Session expired. Please log in again.",
+    "errorCodeUnique": "This unique code already exists",
+    "errorDuplicate": "An entry with this information already exists",
+    "errorGeneral": "An error occurred. Please try again.",
+    "errorNetwork": "Connection error. Check your internet connection."
+  },
+    "carnets": {
+    "header": {
+      "title": "Sick Animals"
+    },
+    "search": {
+      "placeholder": "Search by species or code"
+    },
+    "loading": "Loading...",
+    "errors": {
+      "notConnected": "You must be logged in",
+      "sessionExpired": "Session expired. Please log in again.",
+      "loadingError": "Error during loading",
+      "networkError": "Network error, please try again",
+      "retry": "Retry"
+    },
+    "card": {
+      "code": "Code",
+      "consult": "Consult",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "alert": {
+      "deleteTitle": "Delete Animal",
+      "deleteMessage": "Are you sure you want to delete {{animalName}}?",
+      "deleteConfirm": "Delete",
+      "cancel": "Cancel",
+      "successTitle": "Success",
+      "deleteSuccess": "Animal deleted successfully",
+      "errorTitle": "Error",
+      "deleteError": "Could not delete the animal"
+    },
+    "empty": {
+      "noAnimalFound": "No animal found",
+      "noAnimalRegistered": "No sick animal registered",
+      "addAnimal": "Add an animal"
+    },
+    "count": "{{count}} animal{{count, plural, one {} other {s}}} found"
+  },
+   "discussions": {
+    "header": {
+      "title": "Discussions"
+    },
+    "search": {
+      "placeholder": "Search"
+    },
+    "loading": "Loading...",
+    "errors": {
+      "network": "Unable to load your discussions.",
+      "user_missing": "Missing user data."
+    },
+    "empty": {
+      "title": "No discussions yet",
+      "subtitle": "Start a new conversation",
+      "interlocutor_default": "User"
+    },
+    "alert": {
+      "error_title": "Error"
+    }
+  },
+  
+ 
+  
+  "profile_screen": {
+    "header_title": "Profile",
+    "animal_count": "{count} animals tracked",
+    
+    "sections": {
+      "account": "Account",
+      "preferences": "Preferences",
+      "others": "Others"
+    },
+    
+    "menu_items": {
+      "my_profile": "My Profile",
+      "my_collars": "My Collars",
+      "sick_animals": "My Sick Animals",
+      "notifications": "Notifications",
+      "dark_mode": "Dark Mode",
+      "guide": "User Guide",
+      "customer_service": "Customer Service",
+      "privacy_policy": "Privacy Policy"
+    },
+    
+    "logout_button": "Logout",
+    
+    "photo_alert": {
+      "title": "Edit Profile Photo",
+      "message": "Choose an option",
+      "take_photo": "Take Photo",
+      "choose_gallery": "Choose from Gallery",
+      "cancel": "Cancel"
+    },
+    
+    "logout_modal": {
+      "title": "Logout",
+      "message": "Are you sure you want to log out? This action is irreversible.",
+      "cancel": "Cancel",
+      "confirm": "Logout"
+    }
+  },
+  
+  "products_screen": {
+    "header_title": "Mokine Market",
+    "search_placeholder": "Search",
+    
+    "categories": {
+      "medicaments": "Medicines",
+      "accessoires": "Accessories",
+      "aliments": "Feeds",
+      "vitamines": "Vitamins",
+      "boeufs": "Cattle"
+    },
+    
+    "alert": {
+      "delete_title": "Delete Product",
+      "delete_message": "Are you sure you want to delete \"{title}\"?",
+      "cancel": "Cancel",
+      "delete_confirm": "Delete",
+      "delete_success_title": "Success",
+      "delete_success_message": "Product deleted successfully"
+    }
+  },
+  
+  "vet_home_screen": {
+    "header_title": "Hello",
+    "exit_alert": {
+      "title": "Exit Application",
+      "message": "Do you really want to exit?",
+      "cancel": "Cancel",
+      "confirm": "Yes"
+    },
+    "stats_cards": {
+      "sick_animals": "Sick Animals",
+      "consultations": "Consultations",
+      "products_sold": "Products Sold",
+      "appointments_today": "Appointments Today"
+    },
+    "appointments_section": {
+      "title": "Appointments Today",
+      "add_button": "Add Appointment",
+      "table_headers": {
+        "name": "Name",
+        "city": "City",
+        "day": "Day",
+        "time": "Time"
+      }
+    },
+    "products_section": {
+      "title": "Best-Selling Products"
+    }
+  },
+  
+  "vet_carnet_screen": {
+    "header_title": "Sick Animals",
+    "search_placeholder": "Search animal, farmer, district...",
+    "loading_text": "Loading...",
+    "error": {
+      "access_denied": "Access denied or session expired.",
+      "network_error": "Network error, please try again",
+      "default_error": "Error during loading",
+      "not_logged_in": "You must be logged in",
+      "retry_button": "Retry"
+    },
+    "stats": {
+      "total": "Total",
+      "sick": "Sick",
+      "in_treatment": "In Treatment",
+      "cured": "Cured"
+    },
+    "animal_card": {
+      "code": "Code",
+      "status": {
+        "sick": "Sick",
+        "in_treatment": "In Treatment",
+        "cured": "Cured",
+        "undefined": "Undefined"
+      },
+      "action_button": "View file"
+    },
+    "list_info": {
+      "count_singular": "{{count}} animal found",
+      "count_plural": "{{count}} animals found",
+      "empty_search": "No animal found",
+      "empty_data": "No sick animal registered"
+    }
+  },
+  
+  "detail_vet_screen": {
+    "header_title": "Animal File",
+    "main_info": {
+      "code_label": "Code",
+      "sex_male": "Male",
+      "sex_female": "Female",
+      "sex_label": "Sex",
+      "added_on_label": "Added on"
+    },
+    "status_section": {
+      "title": "Health Status",
+      "change_label": "Change status to:",
+      "status_malade": "Sick",
+      "status_en_traitement": "In Treatment",
+      "status_gueri": "Cured",
+      "status_undefined": "Undefined"
+    },
+    "symptoms_section": {
+      "title": "Observed Symptoms"
+    },
+    "breeder_section": {
+      "title": "Breeder Information",
+      "full_name": "Full Name",
+      "phone": "Phone",
+      "email": "Email",
+      "location": "Location"
+    },
+    "actions": {
+      "call": "Call",
+      "consult": "Consult"
+    },
+    "alerts": {
+      "update_title": "Modify Status",
+      "update_message": "Change the animal's status to \"{{nouvelEtat}}\"?",
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "success_title": "Success",
+      "success_message": "Status updated successfully",
+      "call_error": "Unable to open phone application",
+      "map_error": "Unable to open map application",
+      "network_error": "Network error, please try again",
+      "update_error_default": "Unable to modify status",
+      "error_title":"Error"
+    }
+  },
+  
+  "add_screen": {
+    "title": "Add animal",
+    "placeholder": "5573hhhfeh88",
+    "new": "New",
+    "old": "Old"
+  
+},
+"mesColliers": {
+    "title": "My Collars",
+    "emptyState": {
+      "title": "No collar connected",
+      "message": "Please connect your collars to receive vital data from your animals",
+      "addButton": "Add a collar"
+    },
+    "add_collar_placeholder": "Enter collar number",
+    "add": "Add"
+  },
+  
+  "policy": {
+    "title": "Privacy Policy",
+    "intro": "At {{appName}}, protecting your data is a priority. By using our application, you agree to the collection and use of certain information necessary to improve your experience and ensure the proper functioning of the service.",
+    "appName": "MOKINE",
+    "section1": {
+      "title": "1. Information Collected",
+      "items": [
+        "Photos and data of your animals submitted for pre-diagnosis.",
+        "Location data (only if you enable geolocation).",
+        "Basic account information (name, phone, email)."
+      ]
+    },
+    "section2": {
+      "title": "2. Data Usage",
+      "intro": "Your data is used to:",
+      "items": [
+        "Provide pre-diagnoses and recommendations.",
+        "Improve the quality of our services.",
+        "Connect farmers and veterinarians."
+      ]
+    },
+    "section3": {
+      "title": "3. Data Sharing",
+      "text1": "We only share your data with partner veterinarians and only as part of your follow-up request.",
+      "text2": "Your information is never sold to third parties."
+    },
+    "section4": {
+      "title": "4. Security",
+      "text": "We implement technical measures to protect your data against unauthorized access."
+    },
+    "section5": {
+      "title": "5. Your Rights",
+      "text": "You can request access to your data, correction or deletion at any time by contacting us through the application."
+    }
+  },
+  "services": {
+    "title": "Customer Service",
+    "contacts": {
+      "whatsapp": {
+        "title": "WhatsApp Number",
+        "content": "(+237 696317216)"
+      },
+      "email": {
+        "title": "Our Email",
+        "content": "contact@mokine.com"
+      },
+      "website": {
+        "title": "Our Website Link",
+        "content": "https://mokine.netlify.app"
+      },
+      "facebook": {
+        "title": "Our Facebook Page Link",
+        "content": "facebook.com/mokinevet"
+      },
+      "linkedin": {
+        "title": "Our LinkedIn Page Link",
+        "content": "linkedin.com/company/mokine"
+      }
+    }
+  },
+  "profilvet": {
+    "title": "Profile",
+    "photoModal": {
+      "title": "Change profile picture",
+      "subtitle": "Choose an option",
+      "takePhoto": "Take a photo",
+      "chooseGallery": "Choose from gallery",
+      "cancel": "Cancel"
+    },
+    "photoMessages": {
+      "error": "Error",
+      "cannotSelect": "Unable to select image.",
+      "success": "Success",
+      "updated": "Profile picture updated!",
+      "updateFailed": "Failed to update profile picture.",
+      "cannotSave": "Unable to save picture."
+    },
+    "sections": {
+      "account": {
+        "title": "Account",
+        "myProfile": "My profile",
+        "myConsultations": "My consultations"
+      },
+      "preferences": {
+        "title": "Preferences",
+        "notifications": "Notifications",
+        "darkMode": "Dark mode"
+      },
+      "others": {
+        "title": "Others",
+        "userGuide": "User guide",
+        "customerService": "Customer service",
+        "privacyPolicy": "Privacy policy"
+      }
+    },
+    "logout": {
+      "button": "Logout",
+      "modalTitle": "Logout",
+      "modalMessage": "Are you sure you want to logout? This action is irreversible.",
+      "cancel": "Cancel",
+      "confirm": "Logout"
+    }
+  },
+  
+  "payement": {
+    "title": "Orange Money Payment",
+    "securePayment": "Secure payment",
+    "orderSummary": {
+      "title": "Order Summary"
+    },
+    "paymentDetails": {
+      "title": "Payment Details",
+      "totalAmount": "Total Amount"
+    },
+    "form": {
+      "phoneLabel": "Orange Money Number",
+      "confirmPhoneLabel": "Confirm number",
+      "required": "*",
+      "phonePlaceholder": "6 XX XX XX XX",
+      "infoMessage": "You will receive a notification on your phone to confirm the payment"
+    },
+    "security": {
+      "message": "100% secure payment with Orange Money"
+    },
+    "buttons": {
+      "pay": "Proceed to payment",
+      "processing": "Processing..."
+    },
+    "help": {
+      "text": "Need help? Contact Orange Money customer service"
+    },
+    "alerts": {
+      "error": "Error",
+      "fillAllFields": "Please fill in all fields",
+      "phoneNotMatch": "Phone numbers do not match",
+      "invalidPhone": "Invalid phone number",
+      "paymentInitiated": "Payment initiated",
+      "confirmMessage": "Please dial #150*50# on your Orange Money phone to confirm payment",
+      "ok": "OK"
+    }
+  },
+  
+  "veterinaires": {
+    "title": "Veterinarians",
+    "search": {
+      "placeholder": "Search"
+    },
+    "card": {
+      "prefix": "Dr",
+      "certified": "Certified Veterinarian",
+      "experience": "{{count}} year of experience",
+      "experience_plural": "{{count}} years of experience",
+      "moreButton": "Learn more"
+    },
+    "loading": {
+      "text": "Loading veterinarians..."
+    },
+    "error": {
+      "title": "Error",
+      "prefix": "Error:",
+      "cannotLoad": "Unable to load the list of veterinarians.",
+      "cannotConnect": "Unable to connect to the server to load veterinarians.",
+      "serverError": "Unable to connect to the server.",
+      "retryButton": "Back"
+    },
+    "empty": {
+      "text": "No veterinarian found."
+    }
+  },
+  
+  "prediagnostic": {
+    "title": "Mokine AI",
+    "welcome": {
+      "question": "How can I help you?",
+      "subtitle": "Choose an analysis model"
+    },
+    "input": {
+      "placeholder": "Message Mokine AI...",
+      "disclaimer": "Mokine AI can make mistakes"
+    },
+    "modals": {
+      "chooseModel": {
+        "title": "Choose an analysis model",
+        "feet": {
+          "title": "Feet analysis",
+          "description": "Detect hoof problems"
+        },
+        "skin": {
+          "title": "Skin analysis",
+          "description": "Identify skin diseases"
+        },
+        "mouth": {
+          "title": "Mouth analysis",
+          "description": "Check dental health"
+        }
+      },
+      "imageSource": {
+        "title": "Choose source",
+        "camera": {
+          "title": "Take a photo",
+          "description": "Use the camera"
+        },
+        "gallery": {
+          "title": "Choose from gallery",
+          "description": "Select an existing photo"
+        }
+      }
+    },
+    "sidebar": {
+      "title": "History",
+      "newChat": "New chat"
+    },
+    "analysis": {
+      "symptoms": "Symptoms Analysis",
+      "severity": "Severity:",
+      "probableDisease": "Probable Disease",
+      "detailedDiagnosis": "Detailed Diagnosis",
+      "immediateAdvice": "Immediate Advice 📋",
+      "finalRecommendation": "Final Recommendation",
+      "contactVet": "Contact a veterinarian",
+      "unknown": "Unknown",
+      "noDetection": "No clear detection.",
+      "noDescription": "AI did not provide a detailed description.",
+      "defaultRecommendation": "Please consult a veterinarian for a definitive diagnosis."
+    },
+    "imageAnalysis": {
+      "feet": {
+        "title": "Feet analysis",
+        "confidence": "Confidence:",
+        "unknownKey": "Unknown Key",
+        "unknownValue": "Unknown Value"
+      },
+      "skin": {
+        "title": "Skin condition:",
+        "confidence": "Confidence:",
+        "message": "Message",
+        "noMessage": "No message.",
+        "advice": "Advice",
+        "noAdvice": "No advice.",
+        "reassurance": "Reassurance"
+      },
+      "mouth": {
+        "title": "Diagnosis:",
+        "confidence": "Confidence:",
+        "causes": "Causes",
+        "unknownCause": "Unknown cause",
+        "advice": "Advice",
+        "noAdvice": "No advice.",
+        "prevention": "Prevention",
+        "unknownPrevention": "Unknown prevention"
+      }
+    }
+  },
+  
+  "info": {
+    "headerTitle": "Sick Animal",
+    "especePlaceholder": "Animal species (e.g., Ox, Cow, Calf)",
+    "especeError": "Animal species is required",
+    "codePlaceholder": "Unique numeric code (optional)",
+    "sexePlaceholder": "Choose its gender",
+    "sexeError": "Animal gender is required",
+    "sexeMale": "Male",
+    "sexeFemelle": "Female",
+    "symptomePlaceholder": "Describe the animal's symptoms",
+    "symptomeError": "Symptom description is required",
+    "imageUploadText": "Import animal image",
+    "imageSelected": "Image selected ✅",
+    "saveButton": "Save",
+    "infoText": "The unique code allows you to easily identify your animal.",
+    "alertNotConnectedTitle": "Not connected",
+    "alertNotConnectedMessage": "You must be logged in to add an animal",
+    "alertNotConnectedLogin": "Log in",
+    "alertNotConnectedCancel": "Cancel",
+    "alertSuccessTitle": "Success",
+    "alertSuccessMessage": "Sick animal successfully registered",
+    "alertSuccessOk": "OK",
+    "alertImageTitle": "Import an image",
+    "alertImageMessage": "Choose a source",
+    "alertImageGallery": "Gallery",
+    "alertImageCamera": "Camera",
+    "alertImageCancel": "Cancel",
+    "errorValidation": "Data validation error",
+    "errorSessionExpired": "Session expired. Please log in again.",
+    "errorCodeUnique": "The unique code must be numeric. Please use only numbers.",
+    "errorDuplicate": "This unique code already exists. Please choose another one.",
+    "errorGeneral": "An error occurred during registration. Please check your data.",
+    "errorNetwork": "Network error, please try again"
+  },
+  
+  "marketplace": {
+    "headerTitle": "Mokine Market",
+    "searchPlaceholder": "Search",
+    "categories": {
+      "medicaments": "Medicines",
+      "accessoires": "Accessories",
+      "aliments": "Food",
+      "vitamines": "Vitamins"
+    },
+    "products": {
+      "cyclofin": "Cyclofin",
+      "diphteria": "Diphteria",
+      "vitamineC": "Vitamin C",
+      "ixine": "Ixine",
+      "vermifuge": "Dewormer",
+      "feedia": "Feedia",
+      "aliments": "Food",
+      "vidboo": "Vidboo"
+    },
+    "locations": {
+      "nord": "North Cameroon",
+      "extremeNord": "Far North Cameroon",
+      "adamaoua": "Adamawa Cameroon",
+      "est": "East Cameroon",
+      "centre": "Centre Cameroon",
+      "sud": "South Cameroon"
+    },
+    "currency": "XAF"
+  },
+  
+  "marketplacevet": {
+    "headerTitle": "Publish a Product",
+    "photoLabel": "Product photo *",
+    "photoUploadText": "Add a photo",
+    "photoUploadSubtext": "Format: JPG, PNG (Max 5MB)",
+    "productNameLabel": "Product name *",
+    "productNamePlaceholder": "Ex: Ivermectin 1% - 50ml",
+    "categoryLabel": "Category *",
+    "categories": {
+      "medicaments": "Medicines",
+      "vaccins": "Vaccines",
+      "equipements": "Equipment",
+      "supplements": "Supplements",
+      "antiparasitaires": "Antiparasitics",
+      "produitsSoin": "Care Products"
+    },
+    "priceLabel": "Price (XAF) *",
+    "pricePlaceholder": "50 000",
+    "stockLabel": "Available stock *",
+    "stockPlaceholder": "100",
+    "descriptionLabel": "Product description",
+    "descriptionPlaceholder": "Describe characteristics, dosage, indications...",
+    "infoTitle": "Tips for a good listing",
+    "infoText": "• Clear product photo\n• Competitive price\n• Detailed description\n• Actual stock available",
+    "publishButton": "Publish product",
+    "myProductsLink": "View my published products",
+    "alertImageTitle": "Image selection",
+    "alertImageMessage": "Image selection feature to be implemented",
+    "alertErrorTitle": "Error",
+    "alertErrorMessage": "Please fill in all required fields",
+    "alertSuccessTitle": "Success",
+    "alertSuccessMessage": "Product published successfully!"
+  },
+  
+  "editervet": {
+    "headerTitle": "Edit my profile",
+    "loadingText": "Loading...",
+    "photoHint": "Tap the icon to change photo",
+    "alertPhotoTitle": "Change photo",
+    "alertPhotoMessage": "Choose an option",
+    "alertPhotoGallery": "Gallery",
+    "alertPhotoCamera": "Camera",
+    "alertPhotoCancel": "Cancel",
+    "sectionGeneralInfo": "General Information",
+    "sectionProfessionalInfo": "Professional Information",
+    "namePlaceholder": "Full name",
+    "phonePlaceholder": "Phone number",
+    "regionPlaceholder": "Select a region",
+    "cityPlaceholder": "Select a city",
+    "languagePlaceholder": "Select a language",
+    "languages": {
+      "francais": "French",
+      "anglais": "English",
+      "fulfulbe": "Fulfulde",
+      "pidgin": "Pidgin"
+    },
+    "currentLanguage": "Active language",
+    "vetCodePlaceholder": "Veterinary code",
+    "experiencePlaceholder": "Years of experience",
+    "consultationsPlaceholder": "Number of consultations",
+    "nameError": "Name is required",
+    "phoneErrorRequired": "Phone number is required",
+    "phoneErrorInvalid": "Phone number must contain at least 9 digits",
+    "experienceError": "Experience must be a number",
+    "consultationsError": "Number of consultations must be a number",
+    "vetCodeError": "Veterinary code is required",
+    "saveButton": "Save changes",
+    "alertSuccessTitle": "Success",
+    "alertSuccessMessage": "Profile updated successfully!",
+    "alertSuccessButton": "OK",
+    "alertErrorTitle": "Error",
+    "alertErrorMessage": "Unable to load data",
+    "errorValidation": "Data validation error",
+    "errorSessionExpired": "Session expired. Please log in again.",
+    "errorNetwork": "Connection error. Check your internet connection.",
+    "infoTextVet": "Update your personal and professional information. This data will be visible to farmers.",
+    "infoTextRegular": "Update your personal information. This data will be used to personalize your experience."
+  },
+  
+  "consultation": {
+    "headerTitle": "New Consultation",
+    "breederSectionTitle": "Farmer",
+    "animalSectionTitle": "Animal Information",
+    "symptomsSectionTitle": "Symptoms",
+    "prescriptionSectionTitle": "Prescription",
+    "especeLabel": "Animal species",
+    "especePlaceholder": "Ex: Cattle, Sheep, Goat...",
+    "especeError": "Animal species is required",
+    "sexeLabel": "Gender",
+    "sexeMale": "Male",
+    "sexeFemelle": "Female",
+    "symptomsLabel": "Observed symptoms",
+    "symptomsPlaceholder": "Describe the observed symptoms...",
+    "symptomsError": "Symptoms are required",
+    "prescriptionLabel": "Prescribed treatment",
+    "prescriptionPlaceholder": "Medications, dosage, treatment duration...",
+    "prescriptionError": "Prescription is required",
+    "infoBoxText": "The consultation date will be recorded automatically",
+    "submitButton": "Save consultation",
+    "alertErrorTitle": "Error",
+    "alertErrorMessage": "Please fill in all required fields",
+    "alertConfirmTitle": "Confirm addition",
+    "alertConfirmMessage": "Do you really want to add this consultation?",
+    "alertConfirmCancel": "Cancel",
+    "alertConfirmButton": "Confirm",
+    "alertSuccessTitle": "Success",
+    "alertSuccessMessage": "Consultation added successfully",
+    "alertSuccessButton": "OK",
+    "errorPermission": "You do not have permission",
+    "errorValidation": "Validation error",
+    "errorNetwork": "Network error, please try again",
+    "errorGeneral": "Unable to add consultation"
+  },
+  
+  "mescarnets": {
+    "headerTitle": "My Consultations",
+    "loadingText": "Loading...",
+    "searchPlaceholder": "Search",
+    "countSingular": "consultation found",
+    "countPlural": "consultations found",
+    "consultationDate": "Consultation of",
+    "dateUnavailable": "Date not available",
+    "dateInvalid": "Invalid date",
+    "emptySearchText": "No consultation found",
+    "emptyDefaultText": "No consultation recorded",
+    "addConsultationButton": "Add a consultation",
+    "errorMustLogin": "You must be logged in",
+    "errorSessionExpired": "Session expired. Please log in again.",
+    "errorLoading": "Error loading",
+    "errorNetwork": "Network error, please try again",
+    "retryButton": "Retry"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "searchPlaceholder": "Search a notification",
+    "emptyTitle": "No alert detected",
+    "emptyMessage": "You currently have no notifications. Alerts related to your animals will appear here."
+  },
+  
+  "paramnotif": {
+    "title": "Notifications",
+    "soundMessages": {
+      "title": "Message sounds",
+      "subtitle": "Play a sound for incoming and outgoing messages"
+    },
+    "reminders": {
+      "title": "Reminders",
+      "subtitle": "Receive occasional reminders about unread messages, missed calls or feature updates"
+    },
+    "importantNotifications": {
+      "title": "Important priority notifications",
+      "subtitle": "Show notification previews at the top of the screen"
+    },
+    "reactionNotifications": {
+      "title": "Reaction notifications",
+      "subtitle": "Show notifications for reactions to messages you send"
+    },
+    "calls": {
+      "title": "Calls",
+      "ringtone": {
+        "title": "Ringtone",
+        "subtitle": "Default ringtone"
+      },
+      "vibrate": {
+        "title": "Vibrate",
+        "subtitle": "Default"
+      }
+    }
+  },
+  
+  "produits": {
+    "title": "Mokine Market",
+    "searchPlaceholder": "Search",
+    "categories": {
+      "medicaments": "Medicines",
+      "accessoires": "Accessories",
+      "aliments": "Food",
+      "vitamines": "Vitamins"
+    },
+    "products": {
+      "cyclofin": "Cyclofin",
+      "diphteria": "Diphtheria",
+      "vitaminec": "Vitamin C",
+      "ixine": "Ixine",
+      "vermifuge": "Dewormer",
+      "feedia": "Feedia",
+      "aliments": "Food",
+      "vidboo": "Vidboo"
+    },
+    "locations": {
+      "nord": "North Cameroon",
+      "extremeNord": "Far North Cameroon",
+      "adamaoua": "Adamawa Cameroon",
+      "est": "East Cameroon",
+      "centre": "Centre Cameroon",
+      "sud": "South Cameroon"
+    },
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteTitle": "Delete product",
+      "deleteMessage": "Are you sure you want to delete \"{{productName}}\"?",
+      "cancel": "Cancel",
+      "confirm": "Delete",
+      "successTitle": "Success",
+      "successMessage": "Product deleted successfully"
+    }
+  },
+  "history": {
+    "title": "History",
+    "searchPlaceholder": "Search",
+    "animalName": "Cattle {{id}}",
+    "conditions": {
+      "fievreAfteuse": "Foot-and-mouth disease"
+    },
+    "status": {
+      "malade": "Sick",
+      "gueri": "Healed",
+      "mort": "Dead"
+    }
+  },
+  "bottomTab": {
+    "home": "Home",
+    "discussion": "Chat",
+    "marketplace": "Marketplace"
+  },
+   "contactvet": {
+    "unknownVet": "Unknown Veterinarian",
+    "phone": "Phone",
+    "message": "Message",
+    "audio": "Audio",
+    "video": "Video",
+    "description": "I am Dr {{name}}, a veterinarian specializing in bovine health and tropical diseases. For over 02 years, I have been supporting farmers to improve the health and productivity of their herds. I focus on accessible, practical, and field-adapted care.",
+    "expertiseTitle": "Areas of Expertise",
+    "expertise1": "• Disease diagnosis and treatment",
+    "expertise2": "• Vaccination and health monitoring",
+    "expertise3": "• Reproductive health and animal nutrition",
+    "expertise4": "• Modern farming advice",
+    "locationTitle": "Location",
+    "locationText": "Available throughout Cameroon via the Mokine app",
+    "addFavorite": "Add to favorites",
+    "rateMe": "Rate me"
+  },
+  
+  "detailConsultation": {
+    "headerTitle": "Consultation Details",
+    "shareTitle": "Consultation details",
+    "shareHeader": "📋 CONSULTATION DETAILS",
+    "shareDate": "📅 Date",
+    "shareAt": "at",
+    "shareBreeder": "Breeder",
+    "shareVet": "Veterinarian",
+    "shareTel": "Tel",
+    "shareAnimal": "🐾 ANIMAL",
+    "shareSpecies": "Species",
+    "shareSex": "Sex",
+    "shareMale": "Male",
+    "shareFemale": "Female",
+    "shareBreed": "Breed",
+    "shareAge": "Age",
+    "shareSymptoms": "🩺 SYMPTOMS",
+    "shareNone": "None",
+    "shareDiagnosis": "📋 DIAGNOSIS",
+    "sharePrescription": "💊 PRESCRIPTION",
+    "shareRecommendations": "💡 RECOMMENDATIONS",
+    "shareRef": "Ref",
+    "shareError": "Error",
+    "shareErrorMessage": "Unable to share information",
+    "breederInfo": "Breeder Information",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Location",
+    "consultingVet": "Consulting Veterinarian",
+    "doctor": "Doctor",
+    "specialty": "Specialty",
+    "animalInfo": "Animal Information",
+    "species": "Species",
+    "notSpecified": "Not specified",
+    "sex": "Sex",
+    "male": "Male",
+    "female": "Female",
+    "breed": "Breed",
+    "age": "Age",
+    "observedSymptoms": "Observed Symptoms",
+    "noSymptoms": "No symptoms recorded",
+    "diagnosis": "Diagnosis",
+    "medicalPrescription": "Medical Prescription",
+    "noPrescription": "No prescription",
+    "recommendations": "Recommendations",
+    "consultationDate": "Consultation date",
+    "time": "Time",
+    "breederNote": "Carefully follow the veterinarian's prescriptions and recommendations to ensure your animal's good health.",
+    "na": "N/A",
+    "dr": "Dr."
+  },
+  "edit_profile": {
+    "header_title": "Edit my profile",
+    "loading": "Loading...",
+    "photo": {
+      "hint": "Tap the icon to change photo",
+      "alert_title": "Change photo",
+      "alert_message": "Choose an option",
+      "gallery": "Gallery",
+      "camera": "Camera",
+      "cancel": "Cancel"
+    },
+    "fields": {
+      "name": "Full name",
+      "phone": "Phone number",
+      "region_placeholder": "Select a region",
+      "city_placeholder": "Select a city",
+      "language_placeholder": "Select a language",
+      "language_fr": "French",
+      "language_en": "English",
+      "language_ff": "Fulfulde",
+      "language_pid": "Pidgin"
+    },
+    "validation": {
+      "name_required": "Name is required",
+      "phone_required": "Phone number is required",
+      "phone_invalid": "Phone number must contain at least 9 digits"
+    },
+    "buttons": {
+      "save": "Save changes"
+    },
+    "success": {
+      "title": "Success",
+      "message": "Profile updated successfully!",
+      "ok": "OK"
+    },
+    "api_errors": {
+      "load_title": "Error",
+      "load_fail": "Unable to load data",
+      "validation_default": "Data validation error",
+      "expired_session": "Session expired. Please log in again.",
+      "generic": "An error occurred. Please try again.",
+      "network_fail": "Connection error. Check your internet connection."
+    },
+    "info": {
+      "message": "Update your personal information. This data will be used to personalize your experience.",
+      "current_language": "Active language"
+    }
+  },
+  "localisation": {
+    "title": "Location",
+    "alert": {
+      "title": "No position available",
+      "message": "Please connect your collars to your animals to receive their positions",
+      "button": "OK"
+    },
+    "location": {
+      "region": "Littoral",
+      "city": "Douala"
+    }
+  },
+  "guide": {
+    "title": "User Guide",
+    "intro": {
+      "title": "Welcome to Cattle Collar Tracker",
+      "description": "This guide walks you through step-by-step how to effectively use the connected collar and monitor your cattle's health in real-time."
+    },
+    "sections": {
+      "steps": "Usage Steps",
+      "parameters": "Health Parameters",
+      "tips": "Practical Tips"
+    },
+    "steps": {
+      "step1": {
+        "title": "Cattle Identification",
+        "description": "Register your animal's unique identifier",
+        "detail1": "Click on the 'Connect Collar' button",
+        "detail2": "Enter the cattle identifier (ex: Cow-001)",
+        "detail3": "Select the type: Cow, Bull, or Calf"
+      },
+      "step2": {
+        "title": "LoRaWAN Connection",
+        "description": "Establish connection with the collar",
+        "detail1": "Make sure Bluetooth is enabled on your phone",
+        "detail2": "The collar must be nearby (less than 10 meters)",
+        "detail3": "Connection is established automatically after validation"
+      },
+      "step3": {
+        "title": "Data Consultation",
+        "description": "View health information in real-time",
+        "detail1": "Body temperature updated every 3 seconds",
+        "detail2": "Heart rate in beats per minute",
+        "detail3": "Activity level with visual indicator",
+        "detail4": "Rumination status to detect digestive problems"
+      },
+      "step4": {
+        "title": "Alerts and Notifications",
+        "description": "Receive alerts in case of abnormal values",
+        "detail1": "Red alert for abnormal temperature or heart rate",
+        "detail2": "Orange alert for heat detection (cows)",
+        "detail3": "Sound and visual notifications for quick action"
+      },
+      "step5": {
+        "title": "GPS Location",
+        "description": "Track the position of your cattle",
+        "detail1": "Precise GPS coordinates displayed in real-time",
+        "detail2": "Button to open the map and view location"
+      }
+    },
+    "parameters": {
+      "normalLabel": "Normal",
+      "alertLabel": "Alert",
+      "temperature": {
+        "name": "Body Temperature",
+        "normal": "37.5°C - 39.5°C",
+        "alert": "> 40°C or < 37.5°C (Possible fever)"
+      },
+      "heartRate": {
+        "name": "Heart Rate",
+        "normal": "50 - 90 bpm",
+        "alert": "> 90 bpm or < 50 bpm (Stress or heart problem)"
+      },
+      "rumination": {
+        "name": "Rumination",
+        "normal": "Active regularly",
+        "alert": "Inactive > 4 hours (Possible digestive problem)"
+      }
+    },
+    "tips": {
+      "tip1": {
+        "title": "Check Daily",
+        "description": "Review the data at least once a day to quickly detect any health issues."
+      },
+      "tip2": {
+        "title": "Collar Battery",
+        "description": "Recharge the collar weekly. A low battery can interrupt data transmission."
+      },
+      "tip3": {
+        "title": "Bluetooth Range",
+        "description": "Stay nearby (10-15 meters) for a stable connection and reliable data."
+      },
+      "tip4": {
+        "title": "Contact a Veterinarian",
+        "description": "In case of repeated alerts, consult a veterinarian immediately for an accurate diagnosis."
+      }
+    },
+    "support": {
+      "title": "Need Help?",
+      "description": "Our support team is available to answer all your questions.",
+      "button": "Contact Support"
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+

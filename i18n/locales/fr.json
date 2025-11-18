@@ -1,0 +1,1291 @@
+{
+   "language": {
+    "title": "Choix de la langue",
+    "subtitle": "Pour continuer, vous devez choisir votre langue d'utilisation de l'application",
+    "french": "Français",
+    "english": "English",
+    "fulfulde": "Fulfuldé",
+    "pidgin": "Pidgin"
+  },
+  "onboarding": {
+    "screen1": {
+      "title": "Protéger vos animaux même à distance",
+      "subtitle": "Les maladies animales frappent sans prévenir. Chaque perte est un coup dur pour votre famille et votre communauté."
+    },
+    "screen2": {
+      "title": "Un vétérinaire toujours à vos côtés",
+      "subtitle": "Avec Mokine, bénéficiez de l'expertise vétérinaire directement sur votre téléphone. Plus besoin d'attendre, l'aide est à portée de main."
+    },
+    "screen3": {
+      "title": "Bienvenue sur Mokine",
+      "signup": "S'inscrire",
+      "login": "Se connecter"
+    },
+    "skip": "Passer",
+    "next": "Suivant"
+  },
+  "auth": {
+    "signup": {
+      "title": "Inscription",
+      "subtitle": "Créez un compte et rejoignez la",
+      "mokine": "Mokine",
+      "step1": "Étape 1",
+      "step2": "Étape 2",
+      "name": "Entrez votre nom",
+      "status": "Choisissez votre statut",
+      "veterinarian": "Vétérinaire",
+      "farmer": "Éleveur",
+      "email": "Entrez votre email",
+      "password": "Saisissez votre mot de passe",
+      "confirmPassword": "Confirmer votre mot de passe",
+      "region": "Choisir une région",
+      "city": "Choisir une ville",
+      "phone": "Entrez votre numéro de téléphone",
+      "nextButton": "Suivant",
+      "signupButton": "S'inscrire",
+      "signingUp": "Inscription",
+      "alreadyHaveAccount": "Vous avez déjà un compte ?",
+      "loginLink": "Connectez-vous"
+    },
+    "verifyAccount": {
+  "title": "Vérification",
+  "subtitle": "Entrez le code à 4 chiffres envoyé à votre adresse email.",
+  "codePlaceholder": "Entrez le code",
+  "continueButton": "Continuer",
+  "noCodePrefix": "Vous n’avez pas reçu de code?",
+  "resendLink": "Renvoyez",
+  "errors": {
+    "codeRequired": "Veuillez entrer le code.",
+    "invalidCode": "Code invalide",
+    "verificationError": "Une erreur est survenue lors de la vérification",
+    "genericError": "Erreur"
+  }
+},
+    "login": {
+  "title": "Connexion",
+  "subtitle": "Très content de vous revoir parmi nous",
+  "email": "Entrez votre email",
+  "password": "Saisissez votre mot de passe",
+  "rememberMe": "Se souvenir de moi",
+  "forgotPassword": "mot de passe oublié ?",
+  "loginButton": "Se connecter",
+  "loggingIn": "Connexion en cours...",
+  "noAccount": "Vous n'avez pas de compte?",
+  "signupLink": "Créer un compte",
+  "errors": {
+    "emailRequired": "L'email est obligatoire",
+    "emailInvalid": "Format de l'email invalide",
+    "passwordRequired": "Le mot de passe est obligatoire",
+    "invalidCredentials": "Identifiants incorrects",
+    "networkError": "Erreur réseau, veuillez réessayer"
+  }
+},
+"forgotPassword": {
+  "title": "Mot de passe oublié",
+  "subtitle": "Entrez votre adresse email,\nNous vous enverrons un code à vérifier.",
+  "emailPlaceholder": "Adresse email",
+  "continueButton": "Continuer",
+  "errors": {
+    "emailRequired": "L'adresse email est requise",
+    "serverError": "Impossible de se connecter au serveur"
+  }
+},
+"resetPassword": {
+  "title": "Réinitialisation",
+  "subtitle": "Entrez votre nouveau mot de passe.",
+  "passwordPlaceholder": "Saisissez votre mot de passe",
+  "confirmPasswordPlaceholder": "Confirmez votre mot de passe",
+  "continueButton": "Continuer",
+  "errors": {
+    "passwordRequired": "Veuillez saisir un mot de passe.",
+    "passwordsMismatch": "Les mots de passe ne correspondent pas.",
+    "serverError": "Erreur de connexion au serveur."
+  }
+},
+"passwordResetSuccess": {
+  "title": "Réinitialisation",
+  "message": "Votre mot de passe a été réinitialisé avec succès",
+  "continueButton": "Continuer"
+},
+
+    "verifyEmail": {
+      "title": "Vérification du Code",
+      "subtitle": "Un code de vérification a été envoyé à l'adresse suivante : ",
+      "codePlaceholder": "Entrez le code à 4 chiffres",
+      "continueButton": "Continuer",
+      "noCode": "Je n'ai pas reçu le code. Renvoyer ?",
+      "errors": {
+        "codeRequired": "Veuillez entrer le code de vérification.",
+        "invalidCode": "Code invalide, réessayez !",
+        "verificationError": "Erreur de vérification",
+        "connectionError": "Erreur de connexion au serveur",
+        "resendError": "Impossible de renvoyer le code"
+      },
+      "success": {
+        "resendSuccess": "Un nouveau code a été envoyé !"
+      }
+    },
+"verifyPasswordCode": {
+  "title": "Vérifier le code",
+  "subtitle": "Entrez le code de vérification envoyé à votre email.",
+  "codePlaceholder": "Code de vérification",
+  "continueButton": "Continuer",
+  "noCode": "Vous n'avez pas reçu de code?",
+  "resend": "Renvoyer le code"
+},
+    
+    "errors": {
+      "nameRequired": "Innde ko foti",
+      "statusRequired": "Haalat ko foti",
+      "emailRequired": "Iimeel ko foti",
+      "emailInvalid": "Iimeel moƴƴaani",
+      "passwordRequired": "Finnde ko foti",
+      "passwordTooShort": "Finnde foti huwa jootude 6",
+      "confirmPasswordRequired": "Teeŋtin finnde maa",
+      "passwordsMismatch": "Finnde njoñti",
+      "regionRequired": "Leydi ko foti",
+      "cityRequired": "Wuro ko foti",
+      "phoneRequired": "Limoore ko foti",
+      "phoneTooShort": "Limoore foti huwa jootude 9",
+      "signupError": "Juumre waɗii e winnde"
+    }
+  },
+  "home": {
+    "greeting": "Bonjour,",
+    "progress": {
+      "label": "Animaux"
+    },
+    "dashboard": {
+      "underSurveillance": "Sous surveillance",
+      "healthyAlert": "Alerte santé"
+    },
+    "collars": {
+      "title": "Collier",
+      "noSignal": "Pas de signal",
+      "activity": {
+        "active": "Actif",
+        "inactive": "Inactif"
+      }
+    },
+    "regions": {
+      "extremeNord": "Extrême-Nord",
+      "centre": "Centre",
+      "littoral": "Littoral",
+      "ouest": "Ouest"
+    },
+    "seeMore": "Voir plus",
+    "actions": {
+      "mokineIA": "Mokine IA",
+      "sickAnimals": "Animaux malades",
+      "map": "Carte"
+    },
+    "alert": {
+      "title": "Quitter l'application",
+      "message": "Voulez-vous vraiment quitter l'application ?",
+      "cancel": "Annuler",
+      "confirm": "Quitter"
+    },
+    "modal": {
+      "title": "Aucun collier connecté",
+      "message": "Veuillez mettre votre collier sur l'animal afin de recevoir ses données en temps réel",
+      "button": "OK"
+    },
+    "connectionAlert": {
+      "title": "Aucun collier connecté"
+    }
+  },
+  "infoAnim": {
+    "headerTitle": "Ajouter un animal",
+    "headerTitleEdit": "Modifier l'animal",
+    "especePlaceholder": "Espèce animale (ex: Bovin, Ovin...)",
+    "especeError": "Veuillez saisir l'espèce de l'animal",
+    "codePlaceholder": "Code unique (optionnel)",
+    "sexePlaceholder": "Sélectionner le sexe",
+    "sexeError": "Veuillez sélectionner le sexe",
+    "sexeMale": "Mâle",
+    "sexeFemelle": "Femelle",
+    "etatPlaceholder": "État de santé",
+    "etatError": "Veuillez sélectionner un état",
+    "etatMalade": "Malade",
+    "etatTraitement": "En traitement",
+    "etatGueri": "Guéri",
+    "symptomePlaceholder": "Décrivez les symptômes observés...",
+    "symptomeError": "Veuillez décrire les symptômes",
+    "alertImageTitle": "Ajouter une photo",
+    "alertImageMessage": "Choisissez une option",
+    "alertImageGallery": "Galerie",
+    "alertImageCamera": "Appareil photo",
+    "alertImageCancel": "Annuler",
+    "imageUploadText": "Ajouter une photo (optionnel)",
+    "imageSelected": "Photo sélectionnée",
+    "saveButton": "Enregistrer",
+    "updateButton": "Modifier",
+    "infoText": "Remplissez les informations de votre animal malade. Les champs marqués sont obligatoires.",
+    "infoTextEdit": "Modifiez les informations de votre animal. Les champs marqués sont obligatoires.",
+    "alertNotConnectedTitle": "Non connecté",
+    "alertNotConnectedMessage": "Vous devez être connecté pour enregistrer un animal",
+    "alertNotConnectedLogin": "Se connecter",
+    "alertNotConnectedCancel": "Annuler",
+    "alertSuccessTitle": "Succès",
+    "alertSuccessMessage": "Animal enregistré avec succès !",
+    "alertUpdateSuccessMessage": "Animal modifié avec succès !",
+    "alertSuccessOk": "OK",
+    "errorValidation": "Erreur de validation des données",
+    "errorSessionExpired": "Session expirée. Veuillez vous reconnecter.",
+    "errorCodeUnique": "Ce code unique existe déjà",
+    "errorDuplicate": "Une entrée avec ces informations existe déjà",
+    "errorGeneral": "Une erreur s'est produite. Veuillez réessayer.",
+    "errorNetwork": "Erreur de connexion. Vérifiez votre connexion internet."
+  },
+  "carnets": {
+    "header": {
+      "title": "Animaux malades"
+    },
+    "search": {
+      "placeholder": "Rechercher par espèce ou code"
+    },
+    "loading": "Chargement...",
+    "errors": {
+      "notConnected": "Vous devez être connecté",
+      "sessionExpired": "Session expirée. Veuillez vous reconnecter.",
+      "loadingError": "Erreur lors du chargement",
+      "networkError": "Erreur réseau, veuillez réessayer",
+      "retry": "Réessayer"
+    },
+    "card": {
+      "code": "Code",
+      "consult": "Consulter",
+      "edit": "Modifier",
+      "delete": "Supprimer"
+    },
+    "alert": {
+      "deleteTitle": "Supprimer l'animal",
+      "deleteMessage": "Êtes-vous sûr de vouloir supprimer {{animalName}} ?",
+      "deleteConfirm": "Supprimer",
+      "cancel": "Annuler",
+      "successTitle": "Succès",
+      "deleteSuccess": "Animal supprimé avec succès",
+      "errorTitle": "Erreur",
+      "deleteError": "Impossible de supprimer l'animal"
+    },
+    "empty": {
+      "noAnimalFound": "Aucun animal trouvé",
+      "noAnimalRegistered": "Aucun animal malade enregistré",
+      "addAnimal": "Ajouter un animal"
+    },
+    "count": "{{count}} animal{{count, plural, one {} other {aux}}} trouvé{{count, plural, one {} other {s}}}"
+  },
+   "discussions": {
+    "header": {
+      "title": "Discussions"
+    },
+    "search": {
+      "placeholder": "Rechercher"
+    },
+    "loading": "Chargement...",
+    "errors": {
+      "network": "Impossible de charger vos discussions.",
+      "user_missing": "Données utilisateur manquantes."
+    },
+    "empty": {
+      "title": "Aucune discussion",
+      "subtitle": "Commencez une nouvelle conversation",
+      "interlocutor_default": "Utilisateur"
+    },
+    "alert": {
+      "error_title": "Erreur"
+    }
+  },
+   
+  
+  
+  
+  "profile_screen": {
+    "header_title": "Profil",
+    "animal_count": "{count} animaux suivis",
+    
+    "sections": {
+      "account": "Compte",
+      "preferences": "Préférences",
+      "others": "Autres"
+    },
+    
+    "menu_items": {
+      "my_profile": "Mon profil",
+      "my_collars": "Mes colliers",
+      "sick_animals": "Mes animaux malades",
+      "notifications": "Notifications",
+      "dark_mode": "Mode sombre",
+      "guide": "Guide d'utilisation",
+      "customer_service": "Service client",
+      "privacy_policy": "Politique de confidentialité"
+    },
+    
+    "logout_button": "Déconnexion",
+    
+    "photo_alert": {
+      "title": "Modifier la photo de profil",
+      "message": "Choisissez une option",
+      "take_photo": "Prendre une photo",
+      "choose_gallery": "Choisir depuis la galerie",
+      "cancel": "Annuler"
+    },
+    
+    "logout_modal": {
+      "title": "Déconnexion",
+      "message": "Êtes-vous sûr de vouloir vous déconnecter? Cette action est irréversible.",
+      "cancel": "Annuler",
+      "confirm": "Déconnecter"
+    }
+  },
+  
+  "products_screen": {
+    "header_title": "Mokine Market",
+    "search_placeholder": "Rechercher",
+    
+    "categories": {
+      "medicaments": "Médicaments",
+      "accessoires": "Accessoires",
+      "aliments": "Aliments",
+      "vitamines": "Vitamines",
+      "boeufs": "Bœufs"
+    },
+    
+    "alert": {
+      "delete_title": "Supprimer le produit",
+      "delete_message": "Êtes-vous sûr de vouloir supprimer \"{title}\" ?",
+      "cancel": "Annuler",
+      "delete_confirm": "Supprimer",
+      "delete_success_title": "Succès",
+      "delete_success_message": "Produit supprimé avec succès"
+    }
+  },
+  
+  "vet_home_screen": {
+    "header_title": "Bonjour",
+    "exit_alert": {
+      "title": "Quitter l'application",
+      "message": "Voulez-vous vraiment quitter ?",
+      "cancel": "Annuler",
+      "confirm": "Oui"
+    },
+    "stats_cards": {
+      "sick_animals": "Animaux Malades",
+      "consultations": "Consultations",
+      "products_sold": "Produits Vendus",
+      "appointments_today": "Rendez-vous du jour"
+    },
+    "appointments_section": {
+      "title": "Rendez-vous du jour",
+      "add_button": "Ajouter rendez-vous",
+      "table_headers": {
+        "name": "Nom",
+        "city": "Ville",
+        "day": "Jour",
+        "time": "Heure"
+      }
+    },
+    "products_section": {
+      "title": "Produits les plus vendus"
+    }
+  },
+  
+  "vet_carnet_screen": {
+    "header_title": "Animaux malades",
+    "search_placeholder": "Rechercher animal, éleveur, commune...",
+    "loading_text": "Chargement...",
+    "error": {
+      "access_denied": "Accès refusé ou session expirée.",
+      "network_error": "Erreur réseau, veuillez réessayer",
+      "default_error": "Erreur lors du chargement",
+      "not_logged_in": "Vous devez être connecté",
+      "retry_button": "Réessayer"
+    },
+    "stats": {
+      "total": "Total",
+      "sick": "Malades",
+      "in_treatment": "En traitement",
+      "cured": "Guéris"
+    },
+    "animal_card": {
+      "code": "Code",
+      "status": {
+        "sick": "Malade",
+        "in_treatment": "En traitement",
+        "cured": "Guéri",
+        "undefined": "Non défini"
+      },
+      "action_button": "Voir dossier"
+    },
+    "list_info": {
+      "count_singular": "{{count}} animal trouvé",
+      "count_plural": "{{count}} animaux trouvés",
+      "empty_search": "Aucun animal trouvé",
+      "empty_data": "Aucun animal malade enregistré"
+    }
+  
+},
+
+  "detail_vet_screen": {
+    "header_title": "Dossier Animal",
+    "main_info": {
+      "code_label": "Code",
+      "sex_male": "Mâle",
+      "sex_female": "Femelle",
+      "sex_label": "Sexe",
+      "added_on_label": "Ajouté le"
+    },
+    "status_section": {
+      "title": "État de santé",
+      "change_label": "Modifier l'état :",
+      "status_malade": "Malade",
+      "status_en_traitement": "En traitement",
+      "status_gueri": "Guéri",
+      "status_undefined": "Non défini"
+    },
+    "symptoms_section": {
+      "title": "Symptômes observés"
+    },
+    "breeder_section": {
+      "title": "Informations Éleveur",
+      "full_name": "Nom complet",
+      "phone": "Téléphone",
+      "email": "Email",
+      "location": "Localisation"
+    },
+    "actions": {
+      "call": "Appeler",
+      "consult": "Consulter"
+    },
+    "alerts": {
+      "update_title": "Modifier l'état",
+      "update_message": "Changer l'état de l'animal à \"{{nouvelEtat}}\" ?",
+      "cancel": "Annuler",
+      "error_title":"Erreur",
+      "confirm": "Confirmer",
+      "success_title": "Succès",
+      "success_message": "État modifié avec succès",
+      "call_error": "Impossible d'ouvrir l'application téléphone",
+      "map_error": "Impossible d'ouvrir l'application carte",
+      "network_error": "Erreur réseau, veuillez réessayer",
+      "update_error_default": "Impossible de modifier l'état"
+    }
+  },
+  
+  "add_screen": {
+    "title": "Ajouter animal",
+    "placeholder": "5573hhhfeh88",
+    "new": "Nouveau",
+    "old": "Ancien"
+  
+},
+ "mesColliers": {
+    "title": "Mes Colliers",
+    "emptyState": {
+      "title": "Aucun collier connecté",
+      "message": "Veuillez connecter vos colliers afin de recevoir les données vitales de vos animaux",
+      "addButton": "Ajouter un collier"
+    },
+    "add_collar_placeholder": "Entrez le numéro du collier",
+    "add": "Ajouter"
+  },
+  "policy": {
+    "title": "Politique De Confidentialité",
+    "intro": "Chez {{appName}}, la protection de vos données est une priorité. En utilisant notre application, vous acceptez la collecte et l'utilisation de certaines informations nécessaires pour améliorer votre expérience et assurer le bon fonctionnement du service.",
+    "appName": "MOKINE",
+    "section1": {
+      "title": "1. Informations collectées",
+      "items": [
+        "Photos et données de vos animaux transmises pour le prédiagnostic.",
+        "Données de localisation (uniquement si vous activez la géolocalisation).",
+        "Informations de base du compte (nom, téléphone, e-mail)."
+      ]
+    },
+    "section2": {
+      "title": "2. Utilisation des données",
+      "intro": "Vos données sont utilisées pour :",
+      "items": [
+        "Fournir des prédiagnostics et recommandations.",
+        "Améliorer la qualité de nos services.",
+        "Mettre en relation éleveurs et vétérinaires."
+      ]
+    },
+    "section3": {
+      "title": "3. Partage des données",
+      "text1": "Nous ne partageons vos données qu'avec les vétérinaires partenaires et uniquement dans le cadre de votre demande de suivi.",
+      "text2": "Vos informations ne sont jamais vendues à des tiers."
+    },
+    "section4": {
+      "title": "4. Sécurité",
+      "text": "Nous mettons en place des mesures techniques pour protéger vos données contre tout accès non autorisé."
+    },
+    "section5": {
+      "title": "5. Vos droits",
+      "text": "Vous pouvez à tout moment demander l'accès à vos données, leur correction ou leur suppression en nous contactant via l'application."
+    }
+  },
+  
+  "services": {
+    "title": "Service client",
+    "contacts": {
+      "whatsapp": {
+        "title": "Numéro whatsapp",
+        "content": "(+237 696317216)"
+      },
+      "email": {
+        "title": "Notre email",
+        "content": "contact@mokine.com"
+      },
+      "website": {
+        "title": "Lien de notre site web",
+        "content": "https://mokine.netlify.app"
+      },
+      "facebook": {
+        "title": "Lien de notre page facebook",
+        "content": "facebook.com/mokinevet"
+      },
+      "linkedin": {
+        "title": "Lien de notre page linkedIn",
+        "content": "linkedin.com/company/mokine"
+      }
+    }
+  },
+  
+  "profilvet": {
+    "title": "Profil",
+    "photoModal": {
+      "title": "Modifier la photo de profil",
+      "subtitle": "Choisissez une option",
+      "takePhoto": "Prendre une photo",
+      "chooseGallery": "Choisir depuis la galerie",
+      "cancel": "Annuler"
+    },
+    "photoMessages": {
+      "error": "Erreur",
+      "cannotSelect": "Impossible de sélectionner l'image.",
+      "success": "Succès",
+      "updated": "Photo de profil mise à jour !",
+      "updateFailed": "Échec de la mise à jour de la photo.",
+      "cannotSave": "Impossible de sauvegarder la photo."
+    },
+    "sections": {
+      "account": {
+        "title": "Compte",
+        "myProfile": "Mon profil",
+        "myConsultations": "Mes consultations"
+      },
+      "preferences": {
+        "title": "Préférences",
+        "notifications": "Notifications",
+        "darkMode": "Mode sombre"
+      },
+      "others": {
+        "title": "Autres",
+        "userGuide": "Guide d'utilisation",
+        "customerService": "Service client",
+        "privacyPolicy": "Politique de confidentialité"
+      }
+    },
+    "logout": {
+      "button": "Déconnexion",
+      "modalTitle": "Déconnexion",
+      "modalMessage": "Êtes-vous sûr de vouloir vous déconnecter? Cette action est irréversible.",
+      "cancel": "Annuler",
+      "confirm": "Déconnecter"
+    }
+  },
+
+  
+  "payement": {
+    "title": "Paiement Orange Money",
+    "securePayment": "Paiement sécurisé",
+    "orderSummary": {
+      "title": "Résumé de la commande"
+    },
+    "paymentDetails": {
+      "title": "Détails du paiement",
+      "totalAmount": "Montant total"
+    },
+    "form": {
+      "phoneLabel": "Numéro Orange Money",
+      "confirmPhoneLabel": "Confirmer le numéro",
+      "required": "*",
+      "phonePlaceholder": "6 XX XX XX XX",
+      "infoMessage": "Vous recevrez une notification sur votre téléphone pour confirmer le paiement"
+    },
+    "security": {
+      "message": "Paiement 100% sécurisé avec Orange Money"
+    },
+    "buttons": {
+      "pay": "Procéder au paiement",
+      "processing": "Traitement..."
+    },
+    "help": {
+      "text": "Besoin d'aide ? Contactez le service client Orange Money"
+    },
+    "alerts": {
+      "error": "Erreur",
+      "fillAllFields": "Veuillez remplir tous les champs",
+      "phoneNotMatch": "Les numéros de téléphone ne correspondent pas",
+      "invalidPhone": "Numéro de téléphone invalide",
+      "paymentInitiated": "Paiement initié",
+      "confirmMessage": "Veuillez composer #150*50# sur votre téléphone Orange Money pour confirmer le paiement",
+      "ok": "OK"
+    }
+  },
+
+  "veterinaires": {
+    "title": "Vétérinaires",
+    "search": {
+      "placeholder": "Rechercher"
+    },
+    "card": {
+      "prefix": "Dr",
+      "certified": "Vétérinaire agréé",
+      "experience": "{{count}} an d'expérience",
+      "experience_plural": "{{count}} ans d'expérience",
+      "moreButton": "En savoir plus"
+    },
+    "loading": {
+      "text": "Chargement des vétérinaires..."
+    },
+    "error": {
+      "title": "Erreur",
+      "prefix": "Erreur:",
+      "cannotLoad": "Impossible de charger la liste des vétérinaires.",
+      "cannotConnect": "Impossible de se connecter au serveur pour charger les vétérinaires.",
+      "serverError": "Impossible de se connecter au serveur.",
+      "retryButton": "Retour"
+    },
+    "empty": {
+      "text": "Aucun vétérinaire trouvé."
+    }
+  },
+  
+  "prediagnostic": {
+    "title": "Mokine IA",
+    "welcome": {
+      "question": "Comment puis-je vous aider ?",
+      "subtitle": "Choisissez un modèle d'analyse"
+    },
+    "input": {
+      "placeholder": "Message Mokine IA...",
+      "disclaimer": "Mokine IA peut faire des erreurs"
+    },
+    "modals": {
+      "chooseModel": {
+        "title": "Choisir un modèle d'analyse",
+        "feet": {
+          "title": "Analyse des pieds",
+          "description": "Détectez les problèmes de sabots"
+        },
+        "skin": {
+          "title": "Analyse de la peau",
+          "description": "Identifiez les maladies cutanées"
+        },
+        "mouth": {
+          "title": "Analyse de la bouche",
+          "description": "Vérifiez la santé dentaire"
+        }
+      },
+      "imageSource": {
+        "title": "Choisir la source",
+        "camera": {
+          "title": "Prendre une photo",
+          "description": "Utilisez l'appareil photo"
+        },
+        "gallery": {
+          "title": "Choisir depuis la galerie",
+          "description": "Sélectionnez une photo existante"
+        }
+      }
+    },
+    "sidebar": {
+      "title": "Historique",
+      "newChat": "Nouveau chat"
+    },
+    "analysis": {
+      "symptoms": "Analyse des symptômes",
+      "severity": "Gravité :",
+      "probableDisease": "Maladie Probable",
+      "detailedDiagnosis": "Diagnostic Détaillé",
+      "immediateAdvice": "Conseils Immédiats 📋",
+      "finalRecommendation": "Recommandation Finale",
+      "contactVet": "Contacter un vétérinaire",
+      "unknown": "Inconnue",
+      "noDetection": "Aucune détection claire.",
+      "noDescription": "L'IA n'a pas fourni de description détaillée.",
+      "defaultRecommendation": "Veuillez consulter un vétérinaire pour un diagnostic définitif."
+    },
+    "imageAnalysis": {
+      "feet": {
+        "title": "Analyse des pieds",
+        "confidence": "Confiance :",
+        "unknownKey": "Clé Inconnue",
+        "unknownValue": "Valeur Inconnue"
+      },
+      "skin": {
+        "title": "État de la peau :",
+        "confidence": "Confiance :",
+        "message": "Message",
+        "noMessage": "Aucun message.",
+        "advice": "Conseils",
+        "noAdvice": "Aucun conseil.",
+        "reassurance": "Rassurance"
+      },
+      "mouth": {
+        "title": "Diagnostic :",
+        "confidence": "Confiance :",
+        "causes": "Causes",
+        "unknownCause": "Cause inconnue",
+        "advice": "Conseils",
+        "noAdvice": "Aucun conseil.",
+        "prevention": "Prévention",
+        "unknownPrevention": "Prévention inconnue"
+      }
+    }
+  },
+  
+  "info": {
+    "headerTitle": "Animal malade",
+    "especePlaceholder": "Espèce de l'animal (ex: Boeuf, Vache, Veau)",
+    "especeError": "L'espèce de l'animal est obligatoire",
+    "codePlaceholder": "Code unique numérique (optionnel)",
+    "sexePlaceholder": "Choisissez son sexe",
+    "sexeError": "Le sexe de l'animal est obligatoire",
+    "sexeMale": "Mâle",
+    "sexeFemelle": "Femelle",
+    "symptomePlaceholder": "Décrivez les symptômes de l'animal",
+    "symptomeError": "La description des symptômes est obligatoire",
+    "imageUploadText": "Importer l'image de l'animal",
+    "imageSelected": "Image sélectionnée ✅",
+    "saveButton": "Enregistrer",
+    "infoText": "Le code unique permet d'identifier facilement votre animal.",
+    "alertNotConnectedTitle": "Non connecté",
+    "alertNotConnectedMessage": "Vous devez être connecté pour ajouter un animal",
+    "alertNotConnectedLogin": "Se connecter",
+    "alertNotConnectedCancel": "Annuler",
+    "alertSuccessTitle": "Succès",
+    "alertSuccessMessage": "Animal malade enregistré avec succès",
+    "alertSuccessOk": "OK",
+    "alertImageTitle": "Importer une image",
+    "alertImageMessage": "Choisissez une source",
+    "alertImageGallery": "Galerie",
+    "alertImageCamera": "Caméra",
+    "alertImageCancel": "Annuler",
+    "errorValidation": "Erreur de validation des données",
+    "errorSessionExpired": "Session expirée. Veuillez vous reconnecter.",
+    "errorCodeUnique": "Le code unique doit être numérique. Veuillez utiliser uniquement des chiffres.",
+    "errorDuplicate": "Ce code unique existe déjà. Veuillez en choisir un autre.",
+    "errorGeneral": "Une erreur est survenue lors de l'enregistrement. Veuillez vérifier vos données.",
+    "errorNetwork": "Erreur réseau, veuillez réessayer"
+  },
+  
+  "marketplace": {
+    "headerTitle": "Mokine Market",
+    "searchPlaceholder": "Rechercher",
+    "categories": {
+      "medicaments": "Médicaments",
+      "accessoires": "Accessoires",
+      "aliments": "Aliments",
+      "vitamines": "Vitamines"
+    },
+    "products": {
+      "cyclofin": "Cyclofin",
+      "diphteria": "Diphteria",
+      "vitamineC": "Vitamine C",
+      "ixine": "Ixine",
+      "vermifuge": "Vermifuge",
+      "feedia": "Feedia",
+      "aliments": "Aliments",
+      "vidboo": "Vidboo"
+    },
+    "locations": {
+      "nord": "Nord Cameroun",
+      "extremeNord": "Extrême-Nord Cameroun",
+      "adamaoua": "Adamaoua Cameroun",
+      "est": "Est Cameroun",
+      "centre": "Centre Cameroun",
+      "sud": "Sud Cameroun"
+    },
+    "currency": "F CFA"
+  },
+  
+  "marketplacevet": {
+    "headerTitle": "Publier un Produit",
+    "photoLabel": "Photo du produit *",
+    "photoUploadText": "Ajouter une photo",
+    "photoUploadSubtext": "Format: JPG, PNG (Max 5MB)",
+    "productNameLabel": "Nom du produit *",
+    "productNamePlaceholder": "Ex: Ivermectine 1% - 50ml",
+    "categoryLabel": "Catégorie *",
+    "categories": {
+      "medicaments": "Médicaments",
+      "vaccins": "Vaccins",
+      "equipements": "Équipements",
+      "supplements": "Suppléments",
+      "antiparasitaires": "Antiparasitaires",
+      "produitsSoin": "Produits de soin"
+    },
+    "priceLabel": "Prix (F CFA) *",
+    "pricePlaceholder": "50 000",
+    "stockLabel": "Stock disponible *",
+    "stockPlaceholder": "100",
+    "descriptionLabel": "Description du produit",
+    "descriptionPlaceholder": "Décrivez les caractéristiques, posologie, indications...",
+    "infoTitle": "Conseils pour une bonne annonce",
+    "infoText": "• Photo claire du produit\n• Prix compétitif\n• Description détaillée\n• Stock réel disponible",
+    "publishButton": "Publier le produit",
+    "myProductsLink": "Voir mes produits publiés",
+    "alertImageTitle": "Sélection d'image",
+    "alertImageMessage": "Fonctionnalité de sélection d'image à implémenter",
+    "alertErrorTitle": "Erreur",
+    "alertErrorMessage": "Veuillez remplir tous les champs obligatoires",
+    "alertSuccessTitle": "Succès",
+    "alertSuccessMessage": "Produit publié avec succès!"
+  },
+  
+  "editervet": {
+    "headerTitle": "Modifier mon profil",
+    "loadingText": "Chargement...",
+    "photoHint": "Touchez l'icône pour changer la photo",
+    "alertPhotoTitle": "Changer la photo",
+    "alertPhotoMessage": "Choisissez une option",
+    "alertPhotoGallery": "Galerie",
+    "alertPhotoCamera": "Appareil photo",
+    "alertPhotoCancel": "Annuler",
+    "sectionGeneralInfo": "Informations générales",
+    "sectionProfessionalInfo": "Informations professionnelles",
+    "namePlaceholder": "Nom complet",
+    "phonePlaceholder": "Téléphone",
+    "regionPlaceholder": "Sélectionnez une région",
+    "cityPlaceholder": "Sélectionnez une ville",
+    "languagePlaceholder": "Sélectionnez une langue",
+    "languages": {
+      "francais": "Français",
+      "anglais": "Anglais",
+      "fulfulbe": "Fulfulde",
+      "pidgin": "Pidgin"
+    },
+    "currentLanguage": "Langue active",
+    "vetCodePlaceholder": "Code vétérinaire",
+    "experiencePlaceholder": "Années d'expérience",
+    "consultationsPlaceholder": "Nombre de consultations",
+    "nameError": "Le nom est obligatoire",
+    "phoneErrorRequired": "Le téléphone est obligatoire",
+    "phoneErrorInvalid": "Le numéro doit contenir au moins 9 chiffres",
+    "experienceError": "L'expérience doit être un nombre",
+    "consultationsError": "Le nombre de consultations doit être un nombre",
+    "vetCodeError": "Le code vétérinaire est obligatoire",
+    "saveButton": "Enregistrer les modifications",
+    "alertSuccessTitle": "Succès",
+    "alertSuccessMessage": "Profil mis à jour avec succès !",
+    "alertSuccessButton": "OK",
+    "alertErrorTitle": "Erreur",
+    "alertErrorMessage": "Impossible de charger les données",
+    "errorValidation": "Erreur de validation des données",
+    "errorSessionExpired": "Session expirée. Veuillez vous reconnecter.",
+    "errorNetwork": "Erreur de connexion. Vérifiez votre connexion internet.",
+    "infoTextVet": "Modifiez vos informations personnelles et professionnelles. Ces données seront visibles par les éleveurs.",
+    "infoTextRegular": "Modifiez vos informations personnelles. Ces données seront utilisées pour personnaliser votre expérience."
+  },
+  "consultation": {
+    "headerTitle": "Nouvelle Consultation",
+    "breederSectionTitle": "Éleveur",
+    "animalSectionTitle": "Informations de l'animal",
+    "symptomsSectionTitle": "Symptômes",
+    "prescriptionSectionTitle": "Prescription",
+    "especeLabel": "Espèce animale",
+    "especePlaceholder": "Ex: Bovin, Ovin, Caprin...",
+    "especeError": "L'espèce animale est requise",
+    "sexeLabel": "Sexe",
+    "sexeMale": "Mâle",
+    "sexeFemelle": "Femelle",
+    "symptomsLabel": "Symptômes observés",
+    "symptomsPlaceholder": "Décrivez les symptômes observés...",
+    "symptomsError": "Les symptômes sont requis",
+    "prescriptionLabel": "Traitement prescrit",
+    "prescriptionPlaceholder": "Médicaments, posologie, durée du traitement...",
+    "prescriptionError": "La prescription est requise",
+    "infoBoxText": "La date de consultation sera enregistrée automatiquement",
+    "submitButton": "Enregistrer la consultation",
+    "alertErrorTitle": "Erreur",
+    "alertErrorMessage": "Veuillez remplir tous les champs obligatoires",
+    "alertConfirmTitle": "Confirmer l'ajout",
+    "alertConfirmMessage": "Voulez-vous vraiment ajouter cette consultation ?",
+    "alertConfirmCancel": "Annuler",
+    "alertConfirmButton": "Confirmer",
+    "alertSuccessTitle": "Succès",
+    "alertSuccessMessage": "Consultation ajoutée avec succès",
+    "alertSuccessButton": "OK",
+    "errorPermission": "Vous n'avez pas l'autorisation",
+    "errorValidation": "Erreur de validation",
+    "errorNetwork": "Erreur réseau, veuillez réessayer",
+    "errorGeneral": "Impossible d'ajouter la consultation"
+  },
+  
+  "mescarnets": {
+    "headerTitle": "Mes consultations",
+    "loadingText": "Chargement...",
+    "searchPlaceholder": "Rechercher",
+    "countSingular": "consultation trouvée",
+    "countPlural": "consultations trouvées",
+    "consultationDate": "Consultation du",
+    "dateUnavailable": "Date non disponible",
+    "dateInvalid": "Date invalide",
+    "emptySearchText": "Aucune consultation trouvée",
+    "emptyDefaultText": "Aucune consultation enregistrée",
+    "addConsultationButton": "Ajouter une consultation",
+    "errorMustLogin": "Vous devez être connecté",
+    "errorSessionExpired": "Session expirée. Veuillez vous reconnecter.",
+    "errorLoading": "Erreur lors du chargement",
+    "errorNetwork": "Erreur réseau, veuillez réessayer",
+    "retryButton": "Réessayer"
+  
+},
+
+  "notifications": {
+    "title": "Notifications",
+    "searchPlaceholder": "Rechercher une notification",
+    "emptyTitle": "Aucune alerte détectée",
+    "emptyMessage": "Vous n'avez aucune notification pour le moment. Les alertes concernant vos animaux apparaîtront ici."
+  },
+  
+  "paramnotif": {
+    "title": "Notifications",
+    "soundMessages": {
+      "title": "Son des messages",
+      "subtitle": "Jouer un son pour les messages entrants et sortants"
+    },
+    "reminders": {
+      "title": "Rappels",
+      "subtitle": "Recevez des rappels occasionnels à propos des messages non lus, des appels manqués ou des mises à jours par rapport aux fonctionnalités"
+    },
+    "importantNotifications": {
+      "title": "Notifications de priorité importante",
+      "subtitle": "Afficher les aperçus des notifications en haut de l'écran"
+    },
+    "reactionNotifications": {
+      "title": "Notifications des réactions",
+      "subtitle": "Afficher les notifications pour les réactions aux messages que vous envoyez"
+    },
+    "calls": {
+      "title": "Appels",
+      "ringtone": {
+        "title": "Sonnerie",
+        "subtitle": "Sonnerie par défaut"
+      },
+      "vibrate": {
+        "title": "Vibreur",
+        "subtitle": "Par défaut"
+      }
+    }
+  },
+  
+  "produits": {
+    "title": "Mokine Market",
+    "searchPlaceholder": "Rechercher",
+    "categories": {
+      "medicaments": "Medicaments",
+      "accessoires": "Accessoires",
+      "aliments": "Aliments",
+      "vitamines": "Vitamines"
+    },
+    "products": {
+      "cyclofin": "Cyclofin",
+      "diphteria": "Diphteria",
+      "vitaminec": "Vitamine C",
+      "ixine": "Ixine",
+      "vermifuge": "Vermifuge",
+      "feedia": "Feedia",
+      "aliments": "Aliments",
+      "vidboo": "Vidboo"
+    },
+    "locations": {
+      "nord": "Nord Cameroun",
+      "extremeNord": "Extreme-nord Cameroun",
+      "adamaoua": "Adamaoua Cameroun",
+      "est": "Est Cameroun",
+      "centre": "Centre Cameroun",
+      "sud": "Sud Cameroun"
+    },
+    "actions": {
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "deleteTitle": "Supprimer le produit",
+      "deleteMessage": "Êtes-vous sûr de vouloir supprimer \"{{productName}}\" ?",
+      "cancel": "Annuler",
+      "confirm": "Supprimer",
+      "successTitle": "Succès",
+      "successMessage": "Produit supprimé avec succès"
+    }
+  },
+  "history": {
+    "title": "Historique",
+    "searchPlaceholder": "Rechercher",
+    "animalName": "Boeuf {{id}}",
+    "conditions": {
+      "fievreAfteuse": "fièvre afteuse"
+    },
+    "status": {
+      "malade": "Malade",
+      "gueri": "Guéri",
+      "mort": "Mort"
+    }
+  },
+  "bottomTab": {
+    "home": "Accueil",
+    "discussion": "Discussion",
+    "marketplace": "Marketplace"
+  },
+  
+  "contactvet": {
+    "unknownVet": "Vétérinaire inconnu",
+    "phone": "Téléphone",
+    "message": "Message",
+    "audio": "Audio",
+    "video": "Vidéo",
+    "description": "Je suis Dr {{name}}, vétérinaire spécialisé en santé bovine et maladies tropicales. Depuis plus de 02 ans, j'accompagne les éleveurs pour améliorer la santé et la productivité de leurs troupeaux. Je mets l'accent sur des soins accessibles, pratiques et adaptés au terrain.",
+    "expertiseTitle": "Domaines d'expertise",
+    "expertise1": "• Diagnostic et traitement des maladies",
+    "expertise2": "• Vaccination et suivi sanitaire",
+    "expertise3": "• Santé reproductive et nutrition animale",
+    "expertise4": "• Conseils pour l'élevage moderne",
+    "locationTitle": "Localisation",
+    "locationText": "Disponible partout au Cameroun via l'app Mokine",
+    "addFavorite": "Ajouter au favoris",
+    "rateMe": "Me noter"
+  },
+  
+  "detailConsultation": {
+    "headerTitle": "Détails de la consultation",
+    "shareTitle": "Détails de consultation",
+    "shareHeader": "📋 DÉTAILS DE CONSULTATION",
+    "shareDate": "📅 Date",
+    "shareAt": "à",
+    "shareBreeder": "Éleveur",
+    "shareVet": "Vétérinaire",
+    "shareTel": "Tél",
+    "shareAnimal": "🐾 ANIMAL",
+    "shareSpecies": "Espèce",
+    "shareSex": "Sexe",
+    "shareMale": "Mâle",
+    "shareFemale": "Femelle",
+    "shareBreed": "Race",
+    "shareAge": "Âge",
+    "shareSymptoms": "🩺 SYMPTÔMES",
+    "shareNone": "Aucun",
+    "shareDiagnosis": "📋 DIAGNOSTIC",
+    "sharePrescription": "💊 PRESCRIPTION",
+    "shareRecommendations": "💡 RECOMMANDATIONS",
+    "shareRef": "Réf",
+    "shareError": "Erreur",
+    "shareErrorMessage": "Impossible de partager les informations",
+    "breederInfo": "Informations de l'éleveur",
+    "fullName": "Nom complet",
+    "phone": "Téléphone",
+    "email": "Email",
+    "location": "Localisation",
+    "consultingVet": "Vétérinaire consultant",
+    "doctor": "Docteur",
+    "specialty": "Spécialité",
+    "animalInfo": "Informations de l'animal",
+    "species": "Espèce",
+    "notSpecified": "Non spécifiée",
+    "sex": "Sexe",
+    "male": "Mâle",
+    "female": "Femelle",
+    "breed": "Race",
+    "age": "Âge",
+    "observedSymptoms": "Symptômes observés",
+    "noSymptoms": "Aucun symptôme renseigné",
+    "diagnosis": "Diagnostic",
+    "medicalPrescription": "Prescription médicale",
+    "noPrescription": "Aucune prescription",
+    "recommendations": "Recommandations",
+    "consultationDate": "Date de consultation",
+    "time": "Heure",
+    "breederNote": "Suivez attentivement les prescriptions et recommandations du vétérinaire pour assurer la bonne santé de votre animal.",
+    "na": "N/A",
+    "dr": "Dr."
+  },
+  "edit_profile": {
+    "header_title": "Modifier mon profil",
+    "loading": "Chargement...",
+    "photo": {
+      "hint": "Touchez l'icône pour changer la photo",
+      "alert_title": "Changer la photo",
+      "alert_message": "Choisissez une option",
+      "gallery": "Galerie",
+      "camera": "Appareil photo",
+      "cancel": "Annuler"
+    },
+    "fields": {
+      "name": "Nom complet",
+      "phone": "Téléphone",
+      "region_placeholder": "Sélectionnez une région",
+      "city_placeholder": "Sélectionnez une ville",
+      "language_placeholder": "Sélectionnez une langue",
+      "language_fr": "Français",
+      "language_en": "Anglais",
+      "language_ff": "Fulfulde",
+      "language_pid": "Pidgin"
+    },
+    "validation": {
+      "name_required": "Le nom est obligatoire",
+      "phone_required": "Le téléphone est obligatoire",
+      "phone_invalid": "Le numéro doit contenir au moins 9 chiffres"
+    },
+    "buttons": {
+      "save": "Enregistrer les modifications"
+    },
+    "success": {
+      "title": "Succès",
+      "message": "Profil mis à jour avec succès !",
+      "ok": "OK"
+    },
+    "api_errors": {
+      "load_title": "Erreur",
+      "load_fail": "Impossible de charger les données",
+      "validation_default": "Erreur de validation des données",
+      "expired_session": "Session expirée. Veuillez vous reconnecter.",
+      "generic": "Une erreur s'est produite. Veuillez réessayer.",
+      "network_fail": "Erreur de connexion. Vérifiez votre connexion internet."
+    },
+    "info": {
+      "message": "Modifiez vos informations personnelles. Ces données seront utilisées pour personnaliser votre expérience.",
+      "current_language": "Langue active"
+    }
+  },
+  "localisation": {
+    "title": "Localisation",
+    "alert": {
+      "title": "Aucune position disponible",
+      "message": "Veuillez connecter vos colliers à vos animaux pour recevoir leurs positions",
+      "button": "OK"
+    },
+    "location": {
+      "region": "Littoral",
+      "city": "Douala"
+    }
+  },
+  "guide": {
+    "title": "Guide d'Utilisation",
+    "intro": {
+      "title": "Bienvenue dans le Suivi Collier Bovins",
+      "description": "Ce guide vous accompagne pas à pas pour utiliser efficacement le collier connecté et surveiller la santé de vos bovins en temps réel."
+    },
+    "sections": {
+      "steps": "Étapes d'Utilisation",
+      "parameters": "Paramètres de Santé",
+      "tips": "Conseils Pratiques"
+    },
+    "steps": {
+      "step1": {
+        "title": "Identification du Bovin",
+        "description": "Enregistrez l'identifiant unique de votre animal",
+        "detail1": "Cliquez sur le bouton 'Connecter le Collier'",
+        "detail2": "Entrez l'identifiant du bovin (ex: Vache-001)",
+        "detail3": "Sélectionnez le type: Vache, Taureau ou Veau"
+      },
+      "step2": {
+        "title": "Connexion LoRaWAN",
+        "description": "Établissez la connexion avec le collier",
+        "detail1": "Assurez-vous que le Bluetooth est activé sur votre téléphone",
+        "detail2": "Le collier doit être à proximité (moins de 10 mètres)",
+        "detail3": "La connexion s'établit automatiquement après validation"
+      },
+      "step3": {
+        "title": "Consultation des Données",
+        "description": "Visualisez les informations de santé en temps réel",
+        "detail1": "Température corporelle mise à jour toutes les 3 secondes",
+        "detail2": "Rythme cardiaque en battements par minute",
+        "detail3": "Niveau d'activité avec indicateur visuel",
+        "detail4": "État de rumination pour détecter les problèmes digestifs"
+      },
+      "step4": {
+        "title": "Alertes et Notifications",
+        "description": "Recevez des alertes en cas de valeurs anormales",
+        "detail1": "Alerte rouge pour température ou rythme cardiaque anormal",
+        "detail2": "Alerte orange pour détection des chaleurs (vaches)",
+        "detail3": "Notifications sonores et visuelles pour action rapide"
+      },
+      "step5": {
+        "title": "Localisation GPS",
+        "description": "Suivez la position de vos bovins",
+        "detail1": "Coordonnées GPS précises affichées en temps réel",
+        "detail2": "Bouton pour ouvrir la carte et visualiser l'emplacement"
+      }
+    },
+    "parameters": {
+      "normalLabel": "Normal",
+      "alertLabel": "Alerte",
+      "temperature": {
+        "name": "Température Corporelle",
+        "normal": "37.5°C - 39.5°C",
+        "alert": "> 40°C ou < 37.5°C (Fièvre possible)"
+      },
+      "heartRate": {
+        "name": "Rythme Cardiaque",
+        "normal": "50 - 90 bpm",
+        "alert": "> 90 bpm ou < 50 bpm (Stress ou problème cardiaque)"
+      },
+      "rumination": {
+        "name": "Rumination",
+        "normal": "Active régulièrement",
+        "alert": "Inactive > 4 heures (Problème digestif possible)"
+      }
+    },
+    "tips": {
+      "tip1": {
+        "title": "Vérifiez quotidiennement",
+        "description": "Consultez les données au moins une fois par jour pour détecter rapidement tout problème de santé."
+      },
+      "tip2": {
+        "title": "Batterie du collier",
+        "description": "Rechargez le collier chaque semaine. Une batterie faible peut interrompre la transmission des données."
+      },
+      "tip3": {
+        "title": "Portée LoRaWAN",
+        "description": "Restez à proximité (10-15 mètres) pour une connexion stable et des données fiables."
+      },
+      "tip4": {
+        "title": "Contactez un vétérinaire",
+        "description": "En cas d'alertes répétées, consultez immédiatement un vétérinaire pour un diagnostic précis."
+      }
+    },
+    "support": {
+      "title": "Besoin d'Aide ?",
+      "description": "Notre équipe de support est disponible pour répondre à toutes vos questions.",
+      "button": "Contacter le Support"
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+ 
+
+ 

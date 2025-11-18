@@ -1,0 +1,1286 @@
+{
+  "language": {
+    "title": "Suɓaade ɗemngal",
+    "subtitle": "Ngam jokku, aɗa foti suɓaade ɗemngal mo a njaaɓtoo kuutorgol ngol",
+    "french": "Farayse",
+    "english": "Engele",
+    "fulfulde": "Fulfuldé",
+    "pidgin": "Pidgin"
+  },
+  "onboarding": {
+    "screen1": {
+      "title": "Nanngu na'i mum haa e woote",
+      "subtitle": "Ɓannduuji dabbaaji mbiyataa noon caggal teskito. Kala majjum ko heɓte mawɗo e denndaagal mum e jamaagal mum."
+    },
+    "screen2": {
+      "title": "Doktoor dabbaaji ina e maa sahaa kala",
+      "subtitle": "E Mokine, hesdu cellal doktoor dabbaaji direttere e cinndel maa. Alaa ko foti ɗaaɗtaade, ballal ina e juuɗe maa."
+    },
+    "screen3": {
+      "title": "Jam weli e Mokine",
+      "signup": "Winndu",
+      "login": "Naatnu"
+    },
+    "skip": "Diw",
+    "next": "Yeeso"
+  },
+  "auth": {
+    "signup": {
+      "title": "Winndu",
+      "subtitle": "Sosaa konte etee njeyaa e",
+      "mokine": "Mokine",
+      "step1": "Laawol 1",
+      "step2": "Laawol 2",
+      "name": "Naatnu innde maa",
+      "status": "Suɓo haalat maa",
+      "veterinarian": "Doktoor dabbaaji",
+      "farmer": "Gaynooɗo",
+      "email": "Naatnu iimeel maa",
+      "password": "Naatnu finnde maa",
+      "confirmPassword": "Teeŋtin finnde maa",
+      "region": "Suɓo leydi",
+      "city": "Suɓo wuro",
+      "phone": "Naatnu limoore maa",
+      "nextButton": "Yeeso",
+      "signupButton": "Winndu",
+      "signingUp": "Nana winnda",
+      "alreadyHaveAccount": "Aɗa jogii konte?",
+      "loginLink": "Naatnu"
+    },
+    "login": {
+  "title": "Naatnu",
+  "subtitle": "Min yiɗi ko maa artii amen",
+  "email": "Naatnu iimeel maa",
+  "password": "Naatnu finnde maa",
+  "rememberMe": "Teskito-mi",
+  "forgotPassword": "ɗacc-mi finnde?",
+  "loginButton": "Naatnu",
+  "loggingIn": "Nana naatna...",
+  "noAccount": "Alaa konte?",
+  "signupLink": "Sosaa konte",
+  "errors": {
+    "emailRequired": "Iimeel ko foti",
+    "emailInvalid": "Iimeel moƴƴaani",
+    "passwordRequired": "Finnde ko foti",
+    "invalidCredentials": "Humpito moƴƴaani",
+    "networkError": "Juumre ceŋagol, fuɗɗito goɗɗo"
+  }
+},
+"forgotPassword": {
+  "title": "Ɗacc-mi finnde",
+  "subtitle": "Naatnu ñiiɓirde iimeel maa,\nMin neldaa ma koode ngam ƴeewto.",
+  "emailPlaceholder": "Ñiiɓirde iimeel",
+  "continueButton": "Jokku",
+  "errors": {
+    "emailRequired": "Ñiiɓirde iimeel ko foti",
+    "serverError": "Horiima jokkude e sarworde"
+  }
+},
+"resetPassword": {
+  "title": "Hesɗitin finnde",
+  "subtitle": "Naatnu finnde maa hesere.",
+  "passwordPlaceholder": "Naatnu finnde maa",
+  "confirmPasswordPlaceholder": "Teeŋtin finnde maa",
+  "continueButton": "Jokku",
+  "errors": {
+    "passwordRequired": "Tiiɗno naatnu finnde.",
+    "passwordsMismatch": "Finnde njoñti.",
+    "serverError": "Juumre jokkude e sarworde."
+  }
+},
+"passwordResetSuccess": {
+  "title": "Hesɗitin finnde",
+  "message": "Finnde maa hesɗitinaama no moƴƴi",
+  "continueButton": "Jokku"
+},
+
+    "verifyEmail": {
+      "title": "Ƴeewtugol Kod",
+      "subtitle": "Kod ƴeewtugol neldaama to aderes ngol : ",
+      "codePlaceholder": "Neytu kod limngal 4",
+      "continueButton": "Jokkita",
+      "noCode": "Mi heɓaani kod o. Neldit ?",
+      "errors": {
+        "codeRequired": "Neytu kod ƴeewtugol.",
+        "invalidCode": "Kod o jaɓaaka, jarribo kadi !",
+        "verificationError": "Footere ƴeewtugol",
+        "connectionError": "Footere jokkondiral e server",
+        "resendError": "Heɓaaki nelditde kod o"
+      },
+      "success": {
+        "resendSuccess": "Kod keso neldaama !"
+      }
+    },
+    "verifyAccount": {
+  "title": "Ƴeewtugol",
+  "subtitle": "Neytu kod limngal 4 neldaama to aderes email maa.",
+  "codePlaceholder": "Neytu kod o",
+  "continueButton": "Jokkita",
+  "noCodePrefix": "A heɓaani kod ?",
+  "resendLink": "Neldit",
+  "errors": {
+    "codeRequired": "Neytu kod o, masin.",
+    "invalidCode": "Kod o jaɓaaka",
+    "verificationError": "Footere heɓii e ƴeewtugol",
+    "genericError": "Footere"
+  }
+},
+"verifyPasswordCode": {
+  "title": "Ƴeewto koode",
+  "subtitle": "Naatnu koode ƴeewtagol neldaama e iimeel maa.",
+  "codePlaceholder": "Koode ƴeewtagol",
+  "continueButton": "Jokku",
+  "noCode": "A heɓaani koode?",
+  "resend": "Neldu koode goɗɗo"
+},
+    "errors": {
+      "nameRequired": "Innde ko foti",
+      "statusRequired": "Haalat ko foti",
+      "emailRequired": "Iimeel ko foti",
+      "emailInvalid": "Iimeel moƴƴaani",
+      "passwordRequired": "Finnde ko foti",
+      "passwordTooShort": "Finnde foti huwa jootude 6",
+      "confirmPasswordRequired": "Teeŋtin finnde maa",
+      "passwordsMismatch": "Finnde njoñti",
+      "regionRequired": "Leydi ko foti",
+      "cityRequired": "Wuro ko foti",
+      "phoneRequired": "Limoore ko foti",
+      "phoneTooShort": "Limoore foti huwa jootude 9",
+      "signupError": "Juumre waɗii e winnde"
+    }
+  },
+ "home": {
+    "greeting": "Jam,",
+    "progress": {
+      "label": "Dabbeji"
+    },
+    "dashboard": {
+      "underSurveillance": "E nder ɗowgol",
+      "healthyAlert": "Tinndo cellal"
+    },
+    "collars": {
+      "title": "Liggere",
+      "noSignal": "Alaa signal",
+      "activity": {
+        "active": "Ko gooto",
+        "inactive": "Goɗɗo"
+      }
+    },
+    "regions": {
+      "extremeNord": "Leydi Worgo",
+      "centre": "Leydi Jooɗi",
+      "littoral": "Leydi Ndiyam",
+      "ouest": "Hirnaange"
+    },
+    "seeMore": "Yiy goɗɗum",
+    "actions": {
+      "mokineIA": "Mokine IA",
+      "sickAnimals": "Dabbeji feewɗe",
+      "map": "Karte"
+    },
+    "alert": {
+      "title": "Yalta e jaaynde",
+      "message": "Aɗa yiɗi yalta e jaaynde ndee goonga?",
+      "cancel": "Haaytin",
+      "confirm": "Yalta"
+    },
+    "modal": {
+      "title": "Alaa liggere seŋtunde",
+      "message": "Tiiɗno ligg liggere maa e dabba ngam heɓde keɓe mum e sahaa sahaa",
+      "button": "Eey"
+    },
+    "connectionAlert": {
+      "title": "Alaa liggere seŋtunde"
+    }
+  },
+  "infoAnim": {
+    "headerTitle": "Ɓeydu dabbaare",
+    "headerTitleEdit": "Waylu dabbaare",
+    "especePlaceholder": "Seede dabbaare (wano: Nagge, Mbewa...)",
+    "especeError": "Tiiɗno winndu seede dabbaare",
+    "codePlaceholder": "Kode keewɗo (so a yiɗi)",
+    "sexePlaceholder": "Suɓo gorko walla debbo",
+    "sexeError": "Tiiɗno suɓo gorko walla debbo",
+    "sexeMale": "Gorko",
+    "sexeFemelle": "Debbo",
+    "etatPlaceholder": "Haal kesɗitinagol",
+    "etatError": "Tiiɗno suɓo haal",
+    "etatMalade": "Ndaara",
+    "etatTraitement": "Ko heewi",
+    "etatGueri": "Keewii",
+    "symptomePlaceholder": "Wiindo ko ɗaɗi dabbaare ndee...",
+    "symptomeError": "Tiiɗno wiindo ko ɗaɗi dabbaare",
+    "alertImageTitle": "Ɓeydu natal",
+    "alertImageMessage": "Suɓo golle",
+    "alertImageGallery": "Daartol",
+    "alertImageCamera": "Kaamara",
+    "alertImageCancel": "Haɗtu",
+    "imageUploadText": "Ɓeydu natal (so a yiɗi)",
+    "imageSelected": "Natal suɓaama",
+    "saveButton": "Dantu",
+    "updateButton": "Waylu",
+    "infoText": "Timmu humpito dabbaare maa ndaariingo. Ko ɗaɓɓitaama ena waɗɗii.",
+    "infoTextEdit": "Waylu humpito dabbaare maa. Ko ɗaɓɓitaama ena waɗɗii.",
+    "alertNotConnectedTitle": "Seŋaaki",
+    "alertNotConnectedMessage": "Aɗa waɗɗi seŋde ngam dantu dabbaare",
+    "alertNotConnectedLogin": "Seŋo",
+    "alertNotConnectedCancel": "Haɗtu",
+    "alertSuccessTitle": "Moƴƴii",
+    "alertSuccessMessage": "Dabbaare ndantaama no haaniri!",
+    "alertUpdateSuccessMessage": "Dabbaare waylaama no haaniri!",
+    "alertSuccessOk": "Eey",
+    "errorValidation": "Juumre nder ƴeewngo humpito",
+    "errorSessionExpired": "Sahaa maa gasii. Tiiɗno seŋo kadi.",
+    "errorCodeUnique": "Kode ndee woodi kisa",
+    "errorDuplicate": "Humpito ɗee woodi kisa",
+    "errorGeneral": "Juumre waɗii. Tiiɗno ɓeydito.",
+    "errorNetwork": "Juumre nder ceŋagol. Ƴeewto ceŋagol internet maa."
+  },
+  "carnets": {
+    "header": {
+      "title": "Dabbaaji Ñawɓe"
+    },
+    "search": {
+      "placeholder": "Yiy e lajji walla kodee"
+    },
+    "loading": "Ina lodoo...",
+    "errors": {
+      "notConnected": "Aɗa foti naatude",
+      "sessionExpired": "Session timmii. Tiiɗno naat kadi.",
+      "loadingError": "Juumre waɗii e lodugo",
+      "networkError": "Juumre jolngo, tiiɗno jarribo kadi",
+      "retry": "Jarribo kadi"
+    },
+    "card": {
+      "code": "Kodee",
+      "consult": "Janngu",
+      "edit": "Waylu",
+      "delete": "Haɗ"
+    },
+    "alert": {
+      "deleteTitle": "Haɗ Dabba",
+      "deleteMessage": "Aɗa goongɗini aɗa yiɗi haɗugo {{animalName}}?",
+      "deleteConfirm": "Haɗ",
+      "cancel": "Yaafo",
+      "successTitle": "Jokkere",
+      "deleteSuccess": "Dabba haɗaama e jaaliiɗe",
+      "errorTitle": "Juumre",
+      "deleteError": "Horiima haɗugo dabba o"
+    },
+    "empty": {
+      "noAnimalFound": "Alaa dabba tawaaɗo",
+      "noAnimalRegistered": "Alaa dabba ñawɗo winndaama",
+      "addAnimal": "Ɓeydu Dabba"
+    },
+    "count": "{{count}} dabba{{count, plural, one {} other {aji}}} tawaa{{count, plural, one {ɗo} other {ɗi}}}"
+  },
+  "discussions": {
+    "header": {
+      "title": "Koolol haala"
+    },
+    "search": {
+      "placeholder": "Yiyloowo"
+    },
+    "loading": "Ɗon yewta...",
+    "errors": {
+      "network": "Lattal heɓugo koolol haala ma. Njiɗɗa haala.",
+      "user_missing": "Kaaɗe neɗɗo ɗo majjii."
+    },
+    "empty": {
+      "title": "Alah koolol haala",
+      "subtitle": "Fuɗɗu yewtere kese",
+      "interlocutor_default": "Neɗɗo"
+    },
+    "alert": {
+      "error_title": "Majere"
+    }
+  },
+
+  
+  
+  "profile_screen": {
+    "header_title": "Fijoo",
+    "animal_count": "{count} dabbaaji tokketeeɗi",
+    
+    "sections": {
+      "account": "Konɗu",
+      "preferences": "Ko Njiɗɗaa",
+      "others": "Ko Woɗɗi"
+    },
+    
+    "menu_items": {
+      "my_profile": "Fijam Am",
+      "my_collars": "Kolaaje Am",
+      "sick_animals": "Dabbaaji Am Jaleeɗi",
+      "notifications": "Kabaaruuji",
+      "dark_mode": "Noonde Niɓɓere",
+      "guide": "Kuɓɓirdum Kuutorgal",
+      "customer_service": "Wallirɗo Yimɓe",
+      "privacy_policy": "Sariya Cuddiiɗo"
+    },
+    
+    "logout_button": "Yaltugol",
+    
+    "photo_alert": {
+      "title": "Yiiṭugol Fijoo",
+      "message": "Suɓo ko njiɗɗaa",
+      "take_photo": "Hokku Natal",
+      "choose_gallery": "Suɓo e Yiyirde",
+      "cancel": "Haɗ"
+    },
+    
+    "logout_modal": {
+      "title": "Yaltugol",
+      "message": "Aɗa hooliɗaa a yaltete? Ɗum wattata ko waylude.",
+      "cancel": "Haɗ",
+      "confirm": "Yaltu"
+    }
+  },
+  
+  "products_screen": {
+    "header_title": "Luumo Mokine",
+    "search_placeholder": "Ɗaɓɓita",
+    
+    "categories": {
+      "medicaments": "Lajji",
+      "accessoires": "Kuɗeji",
+      "aliments": "Nyamri",
+      "vitamines": "Vitaminji",
+      "boeufs": "Na'i"
+    },
+    
+    "alert": {
+      "delete_title": "Mboɗɗe Kuɗe",
+      "delete_message": "Aɗa hooliɗaa a yaltina \"{title}\"?",
+      "cancel": "Haɗ",
+      "delete_confirm": "Mboɗɗe",
+      "delete_success_title": "Jaɓɓaama",
+      "delete_success_message": "Kuɗe mboɗɗaama e jaɓɓaama"
+    }
+
+  },
+  
+  "vet_home_screen": {
+    "header_title": "Jamaare",
+    "exit_alert": {
+      "title": "Yaltude Aplikaasiyoŋ",
+      "message": "Aɗa yiɗi yaltude goonga?",
+      "cancel": "Haɗ",
+      "confirm": "Eey"
+    },
+    "stats_cards": {
+      "sick_animals": "Daabbe Naywiɗɗe",
+      "consultations": "Fartiiɓe",
+      "products_sold": "Kuɗe Ceeƴaaɗe",
+      "appointments_today": "Taaƴiiɗe Jooni"
+    },
+    "appointments_section": {
+      "title": "Taaƴiiɗe Jooni",
+      "add_button": "Ɓeydude Taaƴiinde",
+      "table_headers": {
+        "name": "Innde",
+        "city": "Wuro",
+        "day": "Ñalnde",
+        "time": "Waktu"
+      }
+    },
+    "products_section": {
+      "title": "Kuɗe Ɓurɗe Ceeƴeede"
+    }
+  
+},
+
+  "vet_carnet_screen": {
+    "header_title": "Daabbe Naywiɗɗe",
+    "search_placeholder": "Yiylo daaba, joomum, komune...",
+    "loading_text": "Ɗo Riiwa...",
+    "error": {
+      "access_denied": "Naatgol haɗaama walla sahaaɗe keɓgol timmi.",
+      "network_error": "Faatu kiiɗeeji, yafoo ƴeewtugol",
+      "default_error": "Joŋngol nyamaande",
+      "not_logged_in": "Aɗa foti naatde",
+      "retry_button": "Ñeewtu Kadi"
+    },
+    "stats": {
+      "total": "Fuɗɗoode",
+      "sick": "Naywiɗɗe",
+      "in_treatment": "Ɗe Safree",
+      "cured": "Celluɗe"
+    },
+    "animal_card": {
+      "code": "Kod",
+      "status": {
+        "sick": "Naywiɗɗo",
+        "in_treatment": "Ɗo Safree",
+        "cured": "Celluɗo",
+        "undefined": "Alaa"
+      },
+      "action_button": "Yiy Kartaŋ"
+    },
+    "list_info": {
+      "count_singular": "{{count}} daaba tawaama",
+      "count_plural": "{{count}} daabbe tawaama",
+      "empty_search": "Alaa daaba tawaama",
+      "empty_data": "Alaa daaba naywiɗɗo winndaa"
+    }
+  
+},
+
+  "detail_vet_screen": {
+    "header_title": "Dossiyee Daaba",
+    "main_info": {
+      "code_label": "Kood",
+      "sex_male": "Gorko",
+      "sex_female": "Debbo",
+      "sex_label": "Goral",
+      "added_on_label": "Ñalnde Ɗaɓɓitaama"
+    },
+    "status_section": {
+      "title": "Jikku Cellal",
+      "change_label": "Waylu Jikku to:",
+      "status_malade": "Nawɗo",
+      "status_en_traitement": "E Safaara",
+      "status_gueri": "Fayyiima",
+      "status_undefined": "Alaa"
+    },
+    "symptoms_section": {
+      "title": "Maande Nawnaande"
+    },
+    "breeder_section": {
+      "title": "Kabaaru Joom Daaba",
+      "full_name": "Innde Tiiɗunde",
+      "phone": "Teelefoon",
+      "email": "Imeel",
+      "location": "Nokkuure"
+    },
+    "actions": {
+      "call": "Noddude",
+      "consult": "Laartu"
+    },
+    "alerts": {
+      "update_title": "Waylu Jikku",
+      "update_message": "Waylu jikku daaba to \"{{nouvelEtat}}\" ?",
+      "cancel": "Haɗtu",
+      "confirm": "Tabbitu",
+      "success_title": "Woni",
+      "success_message": "Jikku Waylaama Tiiɗɗo",
+      "call_error": "Walaa no Appilikaasiyoŋ Telee leeltiree",
+      "map_error": "Walaa no Appilikaasiyoŋ Carte leeltiree",
+      "network_error": "Hitteen e Netwoork, faɗɗo kadi",
+      "error_title": "Cuɓol",
+
+      "update_error_default": "Jikku Waylaaki"
+    }
+  },
+  "add_screen": {
+    "title": "Ɓeydu nagge",
+    "placeholder": "5573hhhfeh88",
+    "new": "Kesum",
+    "old": "Gila"
+  },
+  "mesColliers": {
+    "title": "Liggere Am",
+    "emptyState": {
+      "title": "Alaa liggere seŋtunde",
+      "message": "Tiiɗno seŋtu liggere maa ngam heɓde keɓe cellal dabbeji maa",
+      "addButton": "Ɓeydu liggere"
+    },
+    "add_collar_placeholder": "Winndito limoore liggere",
+    "add": "Ɓeydu"
+  },
+  
+  "policy": {
+    "title": "Dawirgol Suturo",
+    "intro": "E {{appName}}, suturo keɓe maa ko huunde. So a huutorto joomirde ɗee, a jaɓii naftorogol e waɗde keɓe ɗee ngam ɓeydu golle maa e waɗde joomirde nde moƴƴi.",
+    "appName": "MOKINE",
+    "section1": {
+      "title": "1. Keɓe njogɗaa",
+      "items": [
+        "Ngalɗu e keɓe dow ngesaaji maa neldaa ngam hingeddi adannde.",
+        "Keɓe nokkuuje (so wonaa tawa a hurminii nokkuuje).",
+        "Keɓe aslol konngi (innde, telefono, iimeel)."
+      ]
+    },
+    "section2": {
+      "title": "2. Huutoregol keɓe ɗee",
+      "intro": "Keɓe maa njaaɓataa ngam :",
+      "items": [
+        "Hingedditgol adannde e lollinde maa.",
+        "Ɓeyditgol ko feewi e golle amen.",
+        "Jokkude pelle e dogɓe rewɓe e doftoore."
+      ]
+    },
+    "section3": {
+      "title": "3. Renndinde keɓe",
+      "text1": "Min renndondaa keɓe maa so wonaa doftoore jooɗiiɗe e tan so a ɗaɓɓitii ɗaɓɓude ko feewi e doftoore.",
+      "text2": "Keɓe maa wonaa jeyaaɗe hay sahaa haa e goɗɗe."
+    },
+    "section4": {
+      "title": "4. Suturo",
+      "text": "Min waɗataa ɗoole e yuɓɓoore tekonolooji ngam haɗde keɓe maa e heɓde ko hulaaɗo e jam."
+    },
+    "section5": {
+      "title": "5. Hakkilantaaji maa",
+      "text": "A waawi naamnude keɓe maa sahaa kala, waɗde peɗtinde, walla momtude e jenningol amen e joomirde nde."
+    }
+  },
+  
+  "services": {
+    "title": "Gollo Kiiɗtooɓe",
+    "contacts": {
+      "whatsapp": {
+        "title": "Limoore WhatsApp",
+        "content": "(+237 696317216)"
+      },
+      "email": {
+        "title": "Iimeel Amen",
+        "content": "contact@mokine.com"
+      },
+      "website": {
+        "title": "Liyeen Lowre Geese Amen",
+        "content": "https://mokine.netlify.app"
+      },
+      "facebook": {
+        "title": "Liyeen Hello Facebook Amen",
+        "content": "facebook.com/mokinevet"
+      },
+      "linkedin": {
+        "title": "Liyeen Hello LinkedIn Amen",
+        "content": "linkedin.com/company/mokine"
+      }
+    }
+  },
+  
+  "profilvet": {
+    "title": "Humpito",
+    "photoModal": {
+      "title": "Waylu natal humpito",
+      "subtitle": "Suɓo mbaydi",
+      "takePhoto": "Ɗaɓɓu natal",
+      "chooseGallery": "Suɓo e galeri",
+      "cancel": "Haaytin"
+    },
+    "photoMessages": {
+      "error": "Juumre",
+      "cannotSelect": "Horiima suɓde natal ndee.",
+      "success": "Moƴƴi",
+      "updated": "Natal humpito hesɗitiingol!",
+      "updateFailed": "Hesɗitinde natal falaama.",
+      "cannotSave": "Horiima mooftude natal."
+    },
+    "sections": {
+      "account": {
+        "title": "Konte",
+        "myProfile": "Humpito am",
+        "myConsultations": "Njoɓe am"
+      },
+      "preferences": {
+        "title": "Cuɓe",
+        "notifications": "Beɗɗiiɗe",
+        "darkMode": "Mood takkere"
+      },
+      "others": {
+        "title": "Goɗɗe",
+        "userGuide": "Jaabawol huutorgol",
+        "customerService": "Gollo kiiɗtooɓe",
+        "privacyPolicy": "Jaɓɓorgo suturo"
+      }
+    },
+    "logout": {
+      "button": "Yaltu",
+      "modalTitle": "Yaltu",
+      "modalMessage": "Aɗa yenanaa yaltude? Golle ndee ruttaani.",
+      "cancel": "Haaytin",
+      "confirm": "Yaltu"
+    }
+  },
+  
+  "payement": {
+    "title": "Yoɓagol Orange Money",
+    "securePayment": "Yoɓagol kisal",
+    "orderSummary": {
+      "title": "Teskito Jaabawol"
+    },
+    "paymentDetails": {
+      "title": "Pelle Yoɓagol",
+      "totalAmount": "Kiɗɗo fof"
+    },
+    "form": {
+      "phoneLabel": "Limoore Orange Money",
+      "confirmPhoneLabel": "Teeŋtin limoore",
+      "required": "*",
+      "phonePlaceholder": "6 XX XX XX XX",
+      "infoMessage": "Aɗa heɓa beɗɗiiɗo e cinndel maa ngam teeŋtinde yoɓagol"
+    },
+    "security": {
+      "message": "Yoɓagol kisal 100% e Orange Money"
+    },
+    "buttons": {
+      "pay": "Fuɗɗo yoɓde",
+      "processing": "Ko ngolli..."
+    },
+    "help": {
+      "text": "Aɗa naamnii ballal? Jokkondo gollo kiiɗtooɓe Orange Money"
+    },
+    "alerts": {
+      "error": "Juumre",
+      "fillAllFields": "Tiiɗno heɓtu teelte fof",
+      "phoneNotMatch": "Limooje ndee jokkondiraani",
+      "invalidPhone": "Limoore moƴƴaani",
+      "paymentInitiated": "Yoɓagol fuɗɗii",
+      "confirmMessage": "Tiiɗno dokkito #150*50# e cinndel maa Orange Money ngam teeŋtinde yoɓagol",
+      "ok": "Eey"
+    }
+  },
+  
+  "veterinaires": {
+    "title": "Lootuɓe Dabbayeeji",
+    "search": {
+      "placeholder": "Yiylo"
+    },
+    "card": {
+      "prefix": "Dr",
+      "certified": "Lootu Dabbaaji Jaabawol",
+      "experience": "{{count}} hitaande kuutorgol",
+      "experience_plural": "{{count}} kitti kuutorgol",
+      "moreButton": "Anndito goɗɗum"
+    },
+    "loading": {
+      "text": "Nana njokkondir lootuɓe dabbayeeji..."
+    },
+    "error": {
+      "title": "Juumre",
+      "prefix": "Juumre:",
+      "cannotLoad": "Horiima heɓde doggol lootuɓe dabbayeeji.",
+      "cannotConnect": "Horiima seŋde e sarworde ngam heɓde lootuɓe dabbayeeji.",
+      "serverError": "Horiima seŋde e sarworde.",
+      "retryButton": "Rutto"
+    },
+    "empty": {
+      "text": "Alaa lootu dabbaaji njiytaaka."
+    }
+  },
+  
+  "prediagnostic": {
+    "title": "Mokine IA",
+    "welcome": {
+      "question": "Hol no mbaawmi ballal-ma?",
+      "subtitle": "Suɓo yamre ƴeewagol"
+    },
+    "input": {
+      "placeholder": "Winndito Mokine IA...",
+      "disclaimer": "Mokine IA waawi juumre"
+    },
+    "modals": {
+      "chooseModel": {
+        "title": "Suɓo yamre ƴeewagol",
+        "feet": {
+          "title": "Ƴeewagol koyɗe",
+          "description": "Yiytu caɗeele koyɗe"
+        },
+        "skin": {
+          "title": "Ƴeewagol ngaaɗel",
+          "description": "Anndito ɓannduuji ngaaɗel"
+        },
+        "mouth": {
+          "title": "Ƴeewagol hunuko",
+          "description": "Ƴeewu kisal ɲaameele"
+        }
+      },
+      "imageSource": {
+        "title": "Suɓo ɗaɗol",
+        "camera": {
+          "title": "Ɗaɓɓu natal",
+          "description": "Huutoro kameera"
+        },
+        "gallery": {
+          "title": "Suɓo e galeri",
+          "description": "Suɓo natal woodi"
+        }
+      }
+    },
+    "sidebar": {
+      "title": "Taariiɗo",
+      "newChat": "Haalde hesere"
+    },
+    "analysis": {
+      "symptoms": "Ƴeewagol Siife",
+      "severity": "Toowagol:",
+      "probableDisease": "Ɓanndu Waawndu",
+      "detailedDiagnosis": "Ƴeewngo Peewngo",
+      "immediateAdvice": "Jaabayɗe Ɗoo Jooni 📋",
+      "finalRecommendation": "Jaabawol Gadanal",
+      "contactVet": "Jokkondo lootu dabbaaji",
+      "unknown": "Anndaaka",
+      "noDetection": "Alaa yiytorde haaldoore.",
+      "noDescription": "IA hokkanaani faamre peewnde.",
+      "defaultRecommendation": "Tiiɗno jokkondo lootu dabbaaji ngam ƴeewngo gadanal."
+    },
+    "imageAnalysis": {
+      "feet": {
+        "title": "Ƴeewagol koyɗe",
+        "confidence": "Jannginoore:",
+        "unknownKey": "Dabaare Anndaaka",
+        "unknownValue": "Kiɗɗo Anndaaka"
+      },
+      "skin": {
+        "title": "Nguurndam ngaaɗel:",
+        "confidence": "Jannginoore:",
+        "message": "Ɓatakeewal",
+        "noMessage": "Alaa ɓatakeewal.",
+        "advice": "Jaabayɗe",
+        "noAdvice": "Alaa jaabawol.",
+        "reassurance": "Hulnorde"
+      },
+      "mouth": {
+        "title": "Ƴeewngo:",
+        "confidence": "Jannginoore:",
+        "causes": "Sabaaɓe",
+        "unknownCause": "Sabaabu anndaaka",
+        "advice": "Jaabayɗe",
+        "noAdvice": "Alaa jaabawol.",
+        "prevention": "Faawagol",
+        "unknownPrevention": "Faawagol anndaaka"
+      }
+    }
+  },
+  
+  
+  "info": {
+    "headerTitle": "Dabbaaji keso",
+    "especePlaceholder": "Nokkuure dabbaaji (misaal: Nagge, Naange, Njawdi)",
+    "especeError": "Nokkuure dabbaaji ena waɗɗii",
+    "codePlaceholder": "Koodu keerol (ngonka so a yiɗi)",
+    "sexePlaceholder": "Suɓo jinsuɗo makko",
+    "sexeError": "Jinsuɗo dabbaaji ena waɗɗii",
+    "sexeMale": "Gorko",
+    "sexeFemelle": "Debbo",
+    "symptomePlaceholder": "Winndito sifaaji keso ɗo",
+    "symptomeError": "Winnditagol sifaaji ena waɗɗii",
+    "imageUploadText": "Naamndito natal dabbaaji",
+    "imageSelected": "Natal ena laaɓtaa ✅",
+    "saveButton": "Danndu",
+    "infoText": "Koodu keerol ena waɗɗii ngam anndude dabbaaji maa no haani.",
+    "alertNotConnectedTitle": "A seɓaaki",
+    "alertNotConnectedMessage": "Aɗa foti seɓde ngam ɓeydude dabbaaji",
+    "alertNotConnectedLogin": "Seɓu",
+    "alertNotConnectedCancel": "Haɗtu",
+    "alertSuccessTitle": "Moƴƴii",
+    "alertSuccessMessage": "Dabbaaji keso ena danndaa no haani",
+    "alertSuccessOk": "Eey",
+    "alertImageTitle": "Naamndito natal",
+    "alertImageMessage": "Suɓo ɗaɗi",
+    "alertImageGallery": "Galeri",
+    "alertImageCamera": "Kameera",
+    "alertImageCancel": "Haɗtu",
+    "errorValidation": "Juumre laaɓtugol keɓe",
+    "errorSessionExpired": "Sahaa keewɗo. Tiiɗno seɓu kadi.",
+    "errorCodeUnique": "Koodu keerol foti wonde nimeeri tan. Huutoro nimeeri tan.",
+    "errorDuplicate": "Ngoo koodu keerol woodi kisa hannde. Tiiɗno suɓo goɗɗo.",
+    "errorGeneral": "Juumre waɗii e danndude. Tiiɗno ƴeewto keɓe maa.",
+    "errorNetwork": "Juumre geese, tiiɗno eto kadi"
+  },
+  
+  "marketplace": {
+    "headerTitle": "Mokine Market",
+    "searchPlaceholder": "Yiylo",
+    "categories": {
+      "medicaments": "Lekki",
+      "accessoires": "Kuutorɗe",
+      "aliments": "Ɲaamdu",
+      "vitamines": "Bitamin"
+    },
+    "products": {
+      "cyclofin": "Cyclofin",
+      "diphteria": "Diphteria",
+      "vitamineC": "Bitamin C",
+      "ixine": "Ixine",
+      "vermifuge": "Lekki pulɗi",
+      "feedia": "Feedia",
+      "aliments": "Ɲaamdu",
+      "vidboo": "Vidboo"
+    },
+    "locations": {
+      "nord": "Worgo Kameruun",
+      "extremeNord": "Worgo Rewo Kameruun",
+      "adamaoua": "Adamaawa Kameruun",
+      "est": "Fuɗnaange Kameruun",
+      "centre": "Ɗoɗol Kameruun",
+      "sud": "Worgo Nano Kameruun"
+    },
+    "currency": "F CFA"
+  },
+  
+  "marketplacevet": {
+    "headerTitle": "Waɗtu Kuuɗe",
+    "photoLabel": "Natal kuuɗe *",
+    "photoUploadText": "Ɓeydu natal",
+    "photoUploadSubtext": "Mbaydi: JPG, PNG (Max 5MB)",
+    "productNameLabel": "Innde kuuɗe *",
+    "productNamePlaceholder": "Misaal: Ivermectine 1% - 50ml",
+    "categoryLabel": "Nokkuure *",
+    "categories": {
+      "medicaments": "Lekki",
+      "vaccins": "Kalkuɗe",
+      "equipements": "Kuutorɗe",
+      "supplements": "Ɓeyditorɗe",
+      "antiparasitaires": "Lekki pulɗi",
+      "produitsSoin": "Kuuɗe njuɓɓudi"
+    },
+    "priceLabel": "Kisal (F CFA) *",
+    "pricePlaceholder": "50 000",
+    "stockLabel": "Humpito *",
+    "stockPlaceholder": "100",
+    "descriptionLabel": "Faytinde kuuɗe",
+    "descriptionPlaceholder": "Winndito keerol, ndokkol huutoraade, kabaruuji...",
+    "infoTitle": "Daliilji ngam waɗde haala moƴƴo",
+    "infoText": "• Natal laabo kuuɗe\n• Kisal miisnoore\n• Faytinde no haani\n• Humpito goonga woodi",
+    "publishButton": "Waɗtu kuuɗe",
+    "myProductsLink": "Ƴeew kuuɗe am waɗtaaɗe",
+    "alertImageTitle": "Laaɓtugol natal",
+    "alertImageMessage": "Golle laaɓtugol natal ena waɗɗa kisa jooni",
+    "alertErrorTitle": "Juumre",
+    "alertErrorMessage": "Tiiɗno heɓtu fayti foti",
+    "alertSuccessTitle": "Moƴƴii",
+    "alertSuccessMessage": "Kuuɗe waɗtaama no haani!"
+  },
+  
+  "editervet": {
+    "headerTitle": "Waylu humpito am",
+    "loadingText": "Ko ena ɗakka...",
+    "photoHint": "Ñiiɓo natal ngam waylude",
+    "alertPhotoTitle": "Waylu natal",
+    "alertPhotoMessage": "Suɓo golle",
+    "alertPhotoGallery": "Daartol",
+    "alertPhotoCamera": "Kaamara",
+    "alertPhotoCancel": "Haɗtu",
+    "sectionGeneralInfo": "Humpito keeriingo",
+    "sectionProfessionalInfo": "Humpito golle",
+    "namePlaceholder": "Innde fof",
+    "phonePlaceholder": "Nommburu",
+    "regionPlaceholder": "Suɓo leydi",
+    "cityPlaceholder": "Suɓo wuro",
+    "languagePlaceholder": "Suɓo ɗemngal",
+    "languages": {
+      "francais": "Farayse",
+      "anglais": "Engele",
+      "fulfulbe": "Pulaar",
+      "pidgin": "Pidgin"
+    },
+    "currentLanguage": "Ɗemngal kuutorteengal",
+    "vetCodePlaceholder": "Kode weterinaara",
+    "experiencePlaceholder": "Hitaande golle",
+    "consultationsPlaceholder": "Limoore keɓe",
+    "nameError": "Innde ena waɗɗii",
+    "phoneErrorRequired": "Nommburu ena waɗɗii",
+    "phoneErrorInvalid": "Nommburu foti ɓura 9",
+    "experienceError": "Golle foti wonde limoore",
+    "consultationsError": "Limoore keɓe foti wonde limoore",
+    "vetCodeError": "Kode weterinaara ena waɗɗii",
+    "saveButton": "Dantu waylooji",
+    "alertSuccessTitle": "Moƴƴii",
+    "alertSuccessMessage": "Humpito waylaama no haaniri!",
+    "alertSuccessButton": "Eey",
+    "alertErrorTitle": "Juumre",
+    "alertErrorMessage": "Horiima ɗakkeede humpito",
+    "errorValidation": "Juumre nder ƴeewngo humpito",
+    "errorSessionExpired": "Sahaa maa gasii. Tiiɗno seŋo kadi.",
+    "errorNetwork": "Juumre nder ceŋagol. Ƴeewto ceŋagol internet maa.",
+    "infoTextVet": "Waylu humpito maa keeriingo e golle maa. Ɗee-ɗoo humpito maa, mawndiyanooɓe mbii.",
+    "infoTextRegular": "Waylu humpito maa keeriingo. Ɗee-ɗoo humpito maa artirta ngam ɓamtude huutoragol maa."
+  },
+  "consultation": {
+    "headerTitle": "Njuɓɓinannde Hesere",
+    "breederSectionTitle": "Rewtunoo",
+    "animalSectionTitle": "Kabaruuji dabbaaji",
+    "symptomsSectionTitle": "Sifaaji",
+    "prescriptionSectionTitle": "Lekki waɗtaaki",
+    "especeLabel": "Nokkuure dabbaaji",
+    "especePlaceholder": "Misaal: Nagge, Mbaaɗi, Mbeeɗi...",
+    "especeError": "Nokkuure dabbaaji ena waɗɗii",
+    "sexeLabel": "Jinsuɗo",
+    "sexeMale": "Gorko",
+    "sexeFemelle": "Debbo",
+    "symptomsLabel": "Sifaaji ɗo yiytaa",
+    "symptomsPlaceholder": "Winndito sifaaji ɗo yiytaa...",
+    "symptomsError": "Sifaaji ena waɗɗii",
+    "prescriptionLabel": "Lekki waɗtaaki",
+    "prescriptionPlaceholder": "Lekki, ndokkol huutoraade, sahaa lekki...",
+    "prescriptionError": "Lekki waɗtaaki ena waɗɗii",
+    "infoBoxText": "Ñalnde njuɓɓinannde ena danndaa e jaɓɓitaande",
+    "submitButton": "Danndu njuɓɓinannde",
+    "alertErrorTitle": "Juumre",
+    "alertErrorMessage": "Tiiɗno heɓtu fayti foti",
+    "alertConfirmTitle": "Teeŋtin ɓeydugol",
+    "alertConfirmMessage": "Aɗa yiɗi ɓeyde ndee njuɓɓinannde goonga?",
+    "alertConfirmCancel": "Haɗtu",
+    "alertConfirmButton": "Teeŋtin",
+    "alertSuccessTitle": "Moƴƴii",
+    "alertSuccessMessage": "Njuɓɓinannde ɓeydaama no haani",
+    "alertSuccessButton": "Eey",
+    "errorPermission": "A jogaani jamirgol",
+    "errorValidation": "Juumre laaɓtugol",
+    "errorNetwork": "Juumre geese, tiiɗno eto kadi",
+    "errorGeneral": "Horiima ɓeyde njuɓɓinannde"
+  },
+  
+  "mescarnets": {
+    "headerTitle": "Njuɓɓine am",
+    "loadingText": "Ena wona...",
+    "searchPlaceholder": "Yiylo",
+    "countSingular": "njuɓɓinannde njiytaa",
+    "countPlural": "njuɓɓine njiytaa",
+    "consultationDate": "Njuɓɓinannde ñalnde",
+    "dateUnavailable": "Ñalnde alaa",
+    "dateInvalid": "Ñalnde moƴƴaani",
+    "emptySearchText": "Alaa njuɓɓinannde njiytaa",
+    "emptyDefaultText": "Alaa njuɓɓinannde danndaa",
+    "addConsultationButton": "Ɓeydu njuɓɓinannde",
+    "errorMustLogin": "Aɗa foti seɓde",
+    "errorSessionExpired": "Sahaa keewɗo. Tiiɗno seɓu kadi.",
+    "errorLoading": "Juumre e heɓde",
+    "errorNetwork": "Juumre geese, tiiɗno eto kadi",
+    "retryButton": "Eto kadi"
+  },
+  
+  "notifications": {
+    "title": "Tintine",
+    "searchPlaceholder": "Yiil tintine",
+    "emptyTitle": "Alaa tintine woni",
+    "emptyMessage": "A waɗi alaa tintine haa ñande. Tintine baɗte ngam ndeeji maa maa heɓa ɗoo."
+  },
+  
+  "paramnotif": {
+    "title": "Kabaruuji",
+    "soundMessages": {
+      "title": "Ɗaɗɗe haaltooje",
+      "subtitle": "Waɗ ɗaɗɗe ngam haaltooje nattude e yaltude"
+    },
+    "reminders": {
+      "title": "Tintinol",
+      "subtitle": "Heɓ tintinol sahaa e sahaa baɗte haaltooje ɗe tarawaa, noddirgol cellal walaa keewal baɗte e golle keɓe"
+    },
+    "importantNotifications": {
+      "title": "Kabaruuji muɗɗude",
+      "subtitle": "Hollu kabaruuji e dow yaynirde"
+    },
+    "reactionNotifications": {
+      "title": "Kabaruuji jaabawol",
+      "subtitle": "Hollu kabaruuji ngam jaabawol e haaltooje ɗe neldata"
+    },
+    "calls": {
+      "title": "Nodde",
+      "ringtone": {
+        "title": "Ɗaɗɗe nodde",
+        "subtitle": "Ɗaɗɗe goowɗo"
+      },
+      "vibrate": {
+        "title": "Hokkel",
+        "subtitle": "Goowɗo"
+      }
+    }
+  },
+  
+  "produits": {
+    "title": "Mokine Market",
+    "searchPlaceholder": "Yiylo",
+    "categories": {
+      "medicaments": "Lekki",
+      "accessoires": "Kuɗe",
+      "aliments": "Ñaamdu",
+      "vitamines": "Vitamiine"
+    },
+    "products": {
+      "cyclofin": "Cyclofin",
+      "diphteria": "Diphteria",
+      "vitaminec": "Vitamiine C",
+      "ixine": "Ixine",
+      "vermifuge": "Lekki tolngo",
+      "feedia": "Feedia",
+      "aliments": "Ñaamdu",
+      "vidboo": "Vidboo"
+    },
+    "locations": {
+      "nord": "Rewo Kameruun",
+      "extremeNord": "Rewo Toowɗo Kameruun",
+      "adamaoua": "Adamaawa Kameruun",
+      "est": "Fuɗnaange Kameruun",
+      "centre": "Dowrowol Kameruun",
+      "sud": "Worgo Kameruun"
+    },
+    "actions": {
+      "edit": "Bayyit",
+      "delete": "Momtu",
+      "deleteTitle": "Momtu kuɗol",
+      "deleteMessage": "Aɗa yiɗi tigi momtude \"{{productName}}\"?",
+      "cancel": "Haɗtu",
+      "confirm": "Momtu",
+      "successTitle": "Moƴƴi",
+      "successMessage": "Kuɗol momtaama no haaniri"
+    }
+  },
+  "history": {
+    "title": "Taariixa",
+    "searchPlaceholder": "Yiylo",
+    "animalName": "Nagge {{id}}",
+    "conditions": {
+      "fievreAfteuse": "yabere koyɗe"
+    },
+    "status": {
+      "malade": "Ina yabere",
+      "gueri": "Keñii",
+      "mort": "Maayii"
+    }
+  },
+  "bottomTab": {
+    "home": "Jaɓɓugol",
+    "discussion": "Haaltoore",
+    "marketplace": "Luumo"
+  },
+  "contactvet": {
+    "unknownVet": "Dokotoro jamaaɗo anndaaki",
+    "phone": "Nodditorde",
+    "message": "Ɓatakol",
+    "audio": "Haala",
+    "video": "Widewoo",
+    "description": "Miɗo ko Dokotoro {{name}}, dokotoro ko faamii e cellal nag'ge e jaaje mbarooje. Toon hitaande 02, mi wallitii ɓe mbiyɓe ngam ɓeydude cellal e golle ɗiiɗe mum'en. Mi naamndii e sifaa ɓeydee, golle e timminde leydi.",
+    "expertiseTitle": "Nokkuuje Fannu",
+    "expertise1": "• Faamaade e sifaa jaaje",
+    "expertise2": "• Waɗoore e jokkoraade cellal",
+    "expertise3": "• Cellal yamiroore e ñaamdu dabbe",
+    "expertise4": "• Kaɓirgal ngam mbiytugol hesere",
+    "locationTitle": "Nokku",
+    "locationText": "Heɓi ko fof e Cameroun e daartol Mokine",
+    "addFavorite": "Ɓeydu e nelaaɗe",
+    "rateMe": "Hokku-mi"
+  },
+  
+  "detailConsultation": {
+    "headerTitle": "Koolol Jeytol",
+    "shareTitle": "Koolol jeytol",
+    "shareHeader": "📋 KOOLOL JEYTOL",
+    "shareDate": "📅 Ñalawma",
+    "shareAt": "e",
+    "shareBreeder": "Mbiyɗo",
+    "shareVet": "Dokotoro",
+    "shareTel": "Nodditorde",
+    "shareAnimal": "🐾 DABBE",
+    "shareSpecies": "Seede",
+    "shareSex": "Jinsu",
+    "shareMale": "Gorko",
+    "shareFemale": "Debbo",
+    "shareBreed": "Nguurndam",
+    "shareAge": "Duuɓi",
+    "shareSymptoms": "🩺 CEEƊE",
+    "shareNone": "Alaa",
+    "shareDiagnosis": "📋 FAAMTARE",
+    "sharePrescription": "💊 SIFAA",
+    "shareRecommendations": "💡 KAƁIRGAL",
+    "shareRef": "Ref",
+    "shareError": "Juumre",
+    "shareErrorMessage": "A waawaa yollude humpito",
+    "breederInfo": "Humpito Mbiyɗo",
+    "fullName": "Innde timme",
+    "phone": "Nodditorde",
+    "email": "Iimeel",
+    "location": "Nokku",
+    "consultingVet": "Dokotoro Jeytorde",
+    "doctor": "Dokotoro",
+    "specialty": "Fannu",
+    "animalInfo": "Humpito Dabbe",
+    "species": "Seede",
+    "notSpecified": "Peewaaki",
+    "sex": "Jinsu",
+    "male": "Gorko",
+    "female": "Debbo",
+    "breed": "Nguurndam",
+    "age": "Duuɓi",
+    "observedSymptoms": "Ceeɗe Yiytaaɗe",
+    "noSymptoms": "Alaa ceeɗe winndaaɗe",
+    "diagnosis": "Faamtare",
+    "medicalPrescription": "Sifaa Cellal",
+    "noPrescription": "Alaa sifaa",
+    "recommendations": "Kaɓirgal",
+    "consultationDate": "Ñalawma jeytol",
+    "time": "Waktu",
+    "breederNote": "Jokku e sifaa e kaɓirgal dokotoro ngam timminde cellal dabbe maa.",
+    "na": "Alaa",
+    "dr": "Dokotoro"
+  },
+   "edit_profile": {
+    "header_title": "Waylu humpito am",
+    "loading": "Ko ena ɗakka...",
+    "photo": {
+      "hint": "Ñiiɓo natal ngam waylude",
+      "alert_title": "Waylu natal",
+      "alert_message": "Suɓo golle",
+      "gallery": "Daartol",
+      "camera": "Kaamara",
+      "cancel": "Haɗtu"
+    },
+    "fields": {
+      "name": "Innde fof",
+      "phone": "Nommburu",
+      "region_placeholder": "Suɓo leydi",
+      "city_placeholder": "Suɓo wuro",
+      "language_placeholder": "Suɓo ɗemngal",
+      "language_fr": "Farayse",
+      "language_en": "Engele",
+      "language_ff": "Pulaar",
+      "language_pid": "Pidgin"
+    },
+    "validation": {
+      "name_required": "Innde ena waɗɗii",
+      "phone_required": "Nommburu ena waɗɗii",
+      "phone_invalid": "Nommburu foti ɓura 9"
+    },
+    "buttons": {
+      "save": "Dantu waylooji"
+    },
+    "success": {
+      "title": "Moƴƴii",
+      "message": "Humpito waylaama no haaniri!",
+      "ok": "Eey"
+    },
+    "api_errors": {
+      "load_title": "Juumre",
+      "load_fail": "Horiima ɗakkeede humpito",
+      "validation_default": "Juumre nder ƴeewngo humpito",
+      "expired_session": "Sahaa maa gasii. Tiiɗno seŋo kadi.",
+      "generic": "Juumre waɗii. Tiiɗno ɓeydito.",
+      "network_fail": "Juumre nder ceŋagol. Ƴeewto ceŋagol internet maa."
+    },
+    "info": {
+      "message": "Waylu humpito maa keeriingo. Ɗee-ɗoo humpito maa artirta ngam ɓamtude huutoragol maa.",
+      "current_language": "Ɗemngal kuutorteengal"
+    }
+  },
+  "localisation": {
+    "title": "Nokkuure",
+    "alert": {
+      "title": "Alaa nokkuure heɓii",
+      "message": "Tiiɗno seŋtu liggere maa e dabbeji maa ngam heɓde nokkuure mum'en",
+      "button": "Eey"
+    },
+    "location": {
+      "region": "Leydi Ndiyam",
+      "city": "Duala"
+    }
+  },
+  "guide": {
+    "title": "Jaayndewol Huutorde",
+    "intro": {
+      "title": "Moƴƴere e Naatnugol Kooleer Nag'i",
+      "description": "Jaayndewol ngol woni laawol maa ngam huutoreede kooleer seŋtunde e rewindude cakkitorde nag'i maa e sahaa sahaa."
+    },
+    "sections": {
+      "steps": "Ceɓe Huutorde",
+      "parameters": "Caɗeele Cakkitorde",
+      "tips": "Jeertinɗe Goodɗe"
+    },
+    "steps": {
+      "step1": {
+        "title": "Innde Nag'a",
+        "description": "Winndito innde nag'a maa gooto",
+        "detail1": "Dobo e biiton 'Seŋ Kooleer'",
+        "detail2": "Winndito limoore nag'a (fan: Nag'a-001)",
+        "detail3": "Suɓo fannu: Nag'a Debbo, Nag'a Gorko walla Jebli"
+      },
+      "step2": {
+        "title": "Seŋtugol LoRaWAN",
+        "description": "Seŋ e kooleer ndee",
+        "detail1": "Ƴeew ko Bluetooth hurmii e telefon maa",
+        "detail2": "Kooleer foti wonde e binndi (bannge 10 meteer)",
+        "detail3": "Seŋtugol waɗata jaajol caggal teeŋtinde"
+      },
+      "step3": {
+        "title": "Yiyde Keɓe",
+        "description": "Yiy keɓe cakkitorde e sahaa sahaa",
+        "detail1": "Peeñal ɓesngu hesɗitinaa kala men saaku 3",
+        "detail2": "Darngal bernde e darntooji e men dakiika",
+        "detail3": "Darngal golle e yowre hollaande",
+        "detail4": "Ngonka keɗugol ngam ɓeyde caɗeele rewrude"
+      },
+      "step4": {
+        "title": "Haɓɓitaare e Jeertinɗe",
+        "description": "Heɓ haɓɓitaare so keɓe waawɗe",
+        "detail1": "Haɓɓitaare ɓooyeeri ngam peeñal walla darngal bernde waawaa",
+        "detail2": "Haɓɓitaare toŋŋere ngam ɓeydugol ƴiɗaande (nag'i debbo)",
+        "detail3": "Jeertinɗe defte e ndefte ngam golle yaawnde"
+      },
+      "step5": {
+        "title": "Nokkuure GPS",
+        "description": "Rewindito nokkuure nag'i maa",
+        "detail1": "Koordinaat GPS ceeɓnde hollaama e sahaa sahaa",
+        "detail2": "Biiton ngam udditde kaarte e yiyde nokkuure"
+      }
+    },
+    "parameters": {
+      "normalLabel": "Yamiroore",
+      "alertLabel": "Haɓɓitaare",
+      "temperature": {
+        "name": "Peeñal Ɓesngu",
+        "normal": "37.5°C - 39.5°C",
+        "alert": "> 40°C walla < 37.5°C (Mbaydi waawi)"
+      },
+      "heartRate": {
+        "name": "Darngal Bernde",
+        "normal": "50 - 90 bpm",
+        "alert": "> 90 bpm walla < 50 bpm (Kulol walla caɗeele bernde)"
+      },
+      "rumination": {
+        "name": "Keɗugol",
+        "normal": "Golloowo sahaa kala",
+        "alert": "Hurmiɗo > 4 waktuuji (Caɗeele rewrude waawi)"
+      }
+    },
+    "tips": {
+      "tip1": {
+        "title": "Ƴeew Ñalnde Kala",
+        "description": "Yiy keɓe gooto gooto ñalnde ngam ɓeydude yaawnde caɗeele cakkitorde fow."
+      },
+      "tip2": {
+        "title": "Batri Kooleer",
+        "description": "Heeɓ batri kooleer yontere kala. Batri famɗi waawi haɗde njelditagol keɓe."
+      },
+      "tip3": {
+        "title": "Darngal Bluetooth",
+        "description": "Wond e binndi (10-15 meteer) ngam seŋtugol goodal e keɓe goɗɗe."
+      },
+      "tip4": {
+        "title": "Noddu Daktoraajo Dabbaaji",
+        "description": "So haɓɓitaare keewi, yah yettoro daktoraajo dabbaaji yaawnde ngam ɓeydugol ceeɓndu."
+      }
+    },
+    "support": {
+      "title": "Aɗa Sokli Ballal?",
+      "description": "Ekiip men wallitorde ena woni ngam jaabde enɗam maa fow.",
+      "button": "Noddu Wallitorde"
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+  
